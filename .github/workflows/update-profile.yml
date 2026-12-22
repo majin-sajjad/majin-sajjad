@@ -1,0 +1,44 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-profile-${{ github.ref }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Fetch contribution totals
+        env:
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN || github.token }}
+        run: node scripts/fetch-stats.mjs
+
+      - name: Build and verify profile
+        run: |
+          node scripts/build-profile.mjs
+          node scripts/verify-svgs.mjs
+
+      - name: Commit profile changes
+        if: github.ref_type == 'branch'
+        run: |
+          git add -- data/stats.json assets/*.svg README.md
+          if git diff --cached --quiet -I '^  "generatedAt":'; then
+            echo "No profile changes."
+            exit 0
+          fi
+          git config user.name "majin-sajjad"
+          git config user.email "215594492+majin-sajjad@users.noreply.github.com"
+          git commit -m "chore(profile): refresh contribution stats and visuals"
+          git push origin "HEAD:$GITHUB_REF"
