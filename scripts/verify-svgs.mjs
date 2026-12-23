@@ -52,6 +52,12 @@ const restricted = new Set([
   "73984b27088dd0b041419e14a76602c0bb421798764489ca5fbdac3a046bf066",
 ]);
 
+// Invisible characters and separators must not hide a name: a restricted name
+// split by a dot, slash, line break or zero-width space is still that name.
+const INVISIBLE = /[\u00AD\u034F\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\uFEFF]/g;
+const SEPARATORS = /[\s_\-./\\]+/;
+const PHRASES = new RegExp(`[a-z]+(?:${SEPARATORS.source}[a-z]+)*`, "g");
+
 function checkPrivacy(file, content, issues) {
   // The public credit is authorized only in the hero and its generator.
   if (file === "scripts/build-profile.mjs" || /^assets\/hero-(dark|light)\.svg$/.test(file)) {
@@ -60,9 +66,10 @@ function checkPrivacy(file, content, issues) {
       line => hash("sha256", line) === credit ? " " : line);
   }
   // Only the exact, lowercase public handle may contain the private name.
-  const phrases = content.replace(/(?<!\w)majin-sajjad\b/g, " ").toLowerCase().match(/[a-z]+(?:[ _-]+[a-z]+)*/g) ?? [];
+  const phrases = content.normalize("NFKC").replace(INVISIBLE, "")
+    .replace(/(?<!\w)majin-sajjad\b/g, " ").toLowerCase().match(PHRASES) ?? [];
   for (const phrase of new Set(phrases)) {
-    const words = phrase.split(/[ _-]+/);
+    const words = phrase.split(SEPARATORS);
     const compact = words.join("");
     const matches = word => restricted.has(hash("sha256", word));
     let found = words.some(word => word.length <= 3 && matches(word));
@@ -81,15 +88,23 @@ function checkPrivacy(file, content, issues) {
   }
 }
 
-function walk(dir, extension, out = []) {
+// Lists files under dir whose names match the pattern. A missing directory
+// is normal and yields nothing. Any other failure is reported, because an
+// unreadable folder must never count as a clean one.
+function walk(rootDir, dir, pattern, issues, out = []) {
+  let entries;
   try {
-    for (const ent of readdirSync(dir, { withFileTypes: true })) {
-      const p = join(dir, ent.name);
-      if (ent.isDirectory()) walk(p, extension, out);
-      else if (ent.isFile() && ent.name.endsWith(extension)) out.push(p);
+    entries = readdirSync(dir, { withFileTypes: true });
+  } catch (error) {
+    if (error.code !== "ENOENT") {
+      issues.push({ file: dir.slice(rootDir.length + 1), message: `Cannot read directory (${error.code})` });
     }
-  } catch {
-    // The directory may not exist yet.
+    return out;
+  }
+  for (const ent of entries) {
+    const p = join(dir, ent.name);
+    if (ent.isDirectory()) walk(rootDir, p, pattern, issues, out);
+    else if ((ent.isFile() || ent.isSymbolicLink()) && pattern.test(ent.name)) out.push(p);
   }
   return out;
 }
@@ -114,7 +129,7 @@ function checkStats(rootDir, issues) {
 
 export function auditRepo(rootDir = ROOT) {
   const issues = [];
-  const svgs = walk(join(rootDir, "assets"), ".svg");
+  const svgs = walk(rootDir, join(rootDir, "assets"), /\.svg$/, issues);
   checkStats(rootDir, issues);
   const expected = new Map();
   for (const [panel, height] of Object.entries(panels)) {
@@ -132,9 +147,13 @@ export function auditRepo(rootDir = ROOT) {
     const rel = join("scripts", file);
     checkPrivacy(rel, readFileSync(join(rootDir, rel), "utf8"), issues);
   }
-  for (const file of walk(join(rootDir, "docs"), ".md")) {
+  for (const file of walk(rootDir, join(rootDir, "docs"), /\.mdx?$/i, issues)) {
     const rel = file.slice(rootDir.length + 1);
-    checkPrivacy(rel, readFileSync(file, "utf8"), issues);
+    try {
+      checkPrivacy(rel, readFileSync(file, "utf8"), issues);
+    } catch (error) {
+      issues.push({ file: rel, message: `Cannot read file (${error.code})` });
+    }
   }
 
   const readmePath = join(rootDir, "README.md");
