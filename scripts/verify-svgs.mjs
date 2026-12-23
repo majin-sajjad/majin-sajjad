@@ -13,6 +13,7 @@ import { hash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { findBrokenValue, stripSprites } from "./guards.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -93,11 +94,10 @@ function walk(dir, extension, out = []) {
   return out;
 }
 
-// A broken number must never reach the public profile. Callers strip sprite
-// payloads first, because base64 can spell any of these words.
+// A broken number must never reach the public profile.
 function checkValues(file, content, issues) {
-  const bad = content.match(/\b(?:NaN|Infinity|undefined)\b/);
-  if (bad) issues.push({ file, message: `Output contains "${bad[0]}"` });
+  const broken = findBrokenValue(content);
+  if (broken) issues.push({ file, message: `Output contains the broken value "${broken}"` });
 }
 
 function checkStats(rootDir, issues) {
@@ -215,16 +215,8 @@ export function auditRepo(rootDir = ROOT) {
     }
     // Compressed PNG bytes can spell arbitrary words. Only exempt exact matches
     // to the bundled artwork inside an image href, never text or comments.
-    const markup = content.replace(
-      /(<image\b[^>]*?\s(?:xlink:)?href\s*=\s*)(["'])([^"']*)\2/gi,
-      (attr, prefix, quote, uri) => {
-        if (!uri.startsWith("data:image/png;base64,iVBORw0KGgo") || !spriteUris.has(uri)) {
-          issues.push({ file: rel, message: "Image source is not a bundled Capri sprite" });
-          return attr;
-        }
-        return prefix + quote + quote;
-      },
-    );
+    const markup = stripSprites(content, spriteUris,
+      () => issues.push({ file: rel, message: "Image source is not a bundled Capri sprite" }));
     if (/\bon[a-z]+\s*=/i.test(content)) {
       issues.push({ file: rel, message: "Inline event handler (on*=) is stripped by GitHub" });
     }

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import assert from "node:assert/strict";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { findBrokenValue, stripSprites } from "./guards.mjs";
 
 const root = new URL("../", import.meta.url);
 const stats = JSON.parse(readFileSync(new URL("data/stats.json", root), "utf8"));
@@ -660,14 +661,14 @@ function arsenal(t) {
   return svg(t, 330, leds("bull", "#4ade80", "#16a34a") + leds("peak", "#a3ff7a", "#22c55e"), velocity(t) + loadout(t));
 }
 
+const spriteUris = new Set(Object.values(sprites).map(({ dataUri }) => dataUri));
 mkdirSync(new URL("assets/", root), { recursive: true });
 for (const [mode, theme] of Object.entries(themes)) {
   for (const render of [hero, arcade, arsenal]) {
     const path = `assets/${render.name}-${mode}.svg`;
     const markup = render(theme, mode === "dark");
-    // Sprite payloads are base64 and can spell anything, so check around them.
-    assert(!/\b(?:NaN|Infinity|undefined)\b/.test(markup.replace(/base64,[A-Za-z0-9+/=]+/g, "")),
-      `${path} would contain a non-finite or undefined value`);
+    const broken = findBrokenValue(stripSprites(markup, spriteUris));
+    assert(!broken, `${path} would contain the broken value "${broken}"`);
     writeFileSync(new URL(path, root), markup);
     console.log(`Generated ${path}`);
   }
@@ -685,4 +686,6 @@ const updated = markdown.replace(
   /(<img src="assets\/(hero|arcade|arsenal)-light\.svg"[^>]*? alt=")[^"]*"/g,
   (_, prefix, panel) => `${prefix}${descriptions[panel]}"`,
 );
+const brokenText = findBrokenValue(updated);
+assert(!brokenText, `README.md would contain the broken value "${brokenText}"`);
 if (updated !== markdown) writeFileSync(readme, updated);
