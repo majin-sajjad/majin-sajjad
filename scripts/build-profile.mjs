@@ -212,7 +212,7 @@ ${rain()}
 <rect x="20" y="314" width="326" height="2" fill="url(#neon)"/>
 <path d="M39 320h35m216 0h37" stroke="${cyan}" stroke-dasharray="3 4" stroke-width="2"/>
 ${sprite("pose-sit-edge", 56, 158, 254, "breathe")}
-${bubble([`+${number(totals.year)} commits [200 OK]`, "daemons up. trend bullish."])}
+${bubble([`+${number(totals.year)} contribs [200 OK]`, "daemons up. trend bullish."])}
 </g>
 <g class="talk" opacity="0">
 <g transform="translate(183 304)">${ripple.join("")}</g>
