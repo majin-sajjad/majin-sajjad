@@ -5,7 +5,8 @@
  * - Valid <svg> root with explicit viewBox and width/height
  * - Zero <script>, zero <foreignObject>, zero inline JS event handlers (on*=)
  * - Zero external http(s):// fetches or @import rules (blocked by GitHub CSP/Camo)
- * - Zero banned private/client terms (strict public privacy firewall)
+ * - Zero banned private/client terms (strict public privacy firewall), docs/ included
+ * - Zero NaN, Infinity or undefined in published output, and a sane stats snapshot
  */
 
 import { hash } from "node:crypto";
@@ -79,22 +80,63 @@ function checkPrivacy(file, content, issues) {
   }
 }
 
-function walkSvgs(dir, out = []) {
+function walk(dir, extension, out = []) {
   try {
     for (const ent of readdirSync(dir, { withFileTypes: true })) {
       const p = join(dir, ent.name);
-      if (ent.isDirectory()) walkSvgs(p, out);
-      else if (ent.isFile() && ent.name.endsWith(".svg")) out.push(p);
+      if (ent.isDirectory()) walk(p, extension, out);
+      else if (ent.isFile() && ent.name.endsWith(extension)) out.push(p);
     }
   } catch {
-    // assets/ may not exist yet
+    // The directory may not exist yet.
   }
   return out;
 }
 
+// A broken number must never reach the public profile. Callers strip sprite
+// payloads first, because base64 can spell any of these words.
+function checkValues(file, content, issues) {
+  const bad = content.match(/\b(?:NaN|Infinity|undefined)\b/);
+  if (bad) issues.push({ file, message: `Output contains "${bad[0]}"` });
+}
+
+function checkStats(rootDir, issues) {
+  const file = "data/stats.json";
+  let stats;
+  try {
+    stats = JSON.parse(readFileSync(join(rootDir, file), "utf8"));
+  } catch {
+    issues.push({ file, message: "Missing or unreadable stats snapshot" });
+    return;
+  }
+  const { totals = {}, monthly } = stats;
+  const fail = message => issues.push({ file, message });
+  const counts = {
+    "totals.year": totals.year,
+    "totals.rolling12m": totals.rolling12m,
+    "totals.activeDays": totals.activeDays,
+    "totals.longestStreak": totals.longestStreak,
+    "totals.peakDay.count": totals.peakDay?.count,
+  };
+  if (!Number.isInteger(stats.year)) fail("year must be a whole number");
+  if (!Array.isArray(monthly) || monthly.length !== 12) {
+    fail("Expected exactly 12 monthly totals");
+  } else {
+    monthly.forEach((entry, i) => { counts[`monthly[${i}].total`] = entry?.total; });
+  }
+  for (const [name, value] of Object.entries(counts)) {
+    if (!Number.isFinite(value) || value < 0) fail(`${name} must be a finite, non-negative number`);
+  }
+  // An empty year would publish a blank profile. The fetcher falls back to
+  // the last full year, so zero here means the snapshot is broken.
+  if (!(totals.year > 0)) fail("totals.year must be greater than zero");
+  if (Number.isNaN(Date.parse(totals.peakDay?.date))) fail("totals.peakDay.date must be a date");
+}
+
 export function auditRepo(rootDir = ROOT) {
   const issues = [];
-  const svgs = walkSvgs(join(rootDir, "assets"));
+  const svgs = walk(join(rootDir, "assets"), ".svg");
+  checkStats(rootDir, issues);
   const expected = new Map();
   for (const [panel, height] of Object.entries(panels)) {
     for (const theme of themes) {
@@ -111,11 +153,16 @@ export function auditRepo(rootDir = ROOT) {
     const rel = join("scripts", file);
     checkPrivacy(rel, readFileSync(join(rootDir, rel), "utf8"), issues);
   }
+  for (const file of walk(join(rootDir, "docs"), ".md")) {
+    const rel = file.slice(rootDir.length + 1);
+    checkPrivacy(rel, readFileSync(file, "utf8"), issues);
+  }
 
   const readmePath = join(rootDir, "README.md");
   try {
     const readme = readFileSync(readmePath, "utf8");
     checkPrivacy("README.md", readme, issues);
+    checkValues("README.md", readme, issues);
     const pictures = readme.match(/<picture\b[^>]*>[\s\S]*?<\/picture>/gi) ?? [];
     if (pictures.length !== Object.keys(panels).length) {
       issues.push({ file: "README.md", message: "Expected one picture per panel" });
@@ -200,6 +247,7 @@ export function auditRepo(rootDir = ROOT) {
       issues.push({ file: rel, message: "SVG must be smaller than 900 KB" });
     }
     checkPrivacy(rel, markup, issues);
+    checkValues(rel, markup, issues);
   }
 
   return { svgCount: svgs.length, issues };
