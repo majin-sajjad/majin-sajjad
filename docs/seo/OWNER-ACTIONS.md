@@ -10,7 +10,7 @@ The profile page is rendered by GitHub, so its title, description, share image a
 
 1. **Review and approve the push of `feat/seo-phase1-rollover-guard`.** It keeps the 2026 numbers on screen until 2027 has 14 active days. Without it, the first scheduled run of 2027 publishes an empty profile. `AGENTS.md` forbids pushing without owner approval, so this branch stays local until then.
 2. **After the merge, run the workflow once by hand.** In the repo, open Actions, choose "Update profile", and use "Run workflow". Confirm the run is green.
-3. **Confirm the live files match.** Compare the raw `README.md` and `assets/hero-dark.svg` on GitHub with the local copies (for example by sha256). They should be identical after the run.
+3. **Confirm the live files match the workflow's own commit.** Each run fetches fresh numbers, so the files it publishes will differ from any copy made before the run. If the numbers changed, the run adds a commit titled "chore(profile): refresh contribution stats and visuals". Run `git pull --ff-only`, then compare the raw `README.md` and `assets/hero-dark.svg` on GitHub with the files at that commit (for example by sha256). They should be identical. If the run added no commit, compare with the merge commit instead. To also prove the build is reproducible, run `node scripts/build-profile.mjs` on the pulled commit and check that `git status` stays clean.
 4. **Fast-forward the primary checkout.** `~/Projects/personal/majin-sajjad` is on `6563030`, one commit behind `bf06dad` on the remote. Run `git pull --ff-only` there, and again after the merge.
 
 ## Profile settings (github.com, Settings, Public profile)
