@@ -13,7 +13,7 @@ import { hash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { findBrokenValue, stripSprites } from "./guards.mjs";
+import { MONTHS, findBrokenValue, stripSprites } from "./guards.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -122,7 +122,10 @@ function checkStats(rootDir, issues) {
   if (!Array.isArray(monthly) || monthly.length !== 12) {
     fail("Expected exactly 12 monthly totals");
   } else {
-    monthly.forEach((entry, i) => { counts[`monthly[${i}].total`] = entry?.total; });
+    monthly.forEach((entry, i) => {
+      counts[`monthly[${i}].total`] = entry?.total;
+      if (entry?.month !== MONTHS[i]) fail(`monthly[${i}].month must be "${MONTHS[i]}"`);
+    });
   }
   for (const [name, value] of Object.entries(counts)) {
     if (!Number.isFinite(value) || value < 0) fail(`${name} must be a finite, non-negative number`);

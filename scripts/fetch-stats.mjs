@@ -8,6 +8,7 @@ import { execSync } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { MONTHS } from "./guards.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -148,8 +149,7 @@ export async function main({ now = new Date(), explicitYear = EXPLICIT_YEAR, loa
   }
 
   // Monthly totals for the selected year
-  const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const monthly = monthNames.map((label, idx) => {
+  const monthly = MONTHS.map((label, idx) => {
     const prefix = `${year}-${String(idx + 1).padStart(2, "0")}`;
     const total = yearDays
       .filter((d) => d.date.startsWith(prefix))

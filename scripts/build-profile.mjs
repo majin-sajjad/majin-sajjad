@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import assert from "node:assert/strict";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { findBrokenValue, stripSprites } from "./guards.mjs";
+import { MONTHS, findBrokenValue, stripSprites } from "./guards.mjs";
 
 const root = new URL("../", import.meta.url);
 const stats = JSON.parse(readFileSync(new URL("data/stats.json", root), "utf8"));
@@ -20,10 +20,9 @@ const totals = {
     count: count(peakDay.count),
   },
 };
-const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const monthly = monthNames.map((name, i) => {
+const monthly = MONTHS.map((name, i) => {
   const entry = Array.isArray(stats.monthly) ? stats.monthly[i] : null;
-  return { month: typeof entry?.month === "string" ? entry.month : name, total: count(entry?.total) };
+  return { month: name, total: count(entry?.total) };
 });
 const calendar = stats.calendar;
 const number = new Intl.NumberFormat("en-US").format;

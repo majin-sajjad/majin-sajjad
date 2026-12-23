@@ -3,6 +3,10 @@
  * published output by exactly the same rules.
  */
 
+// Month labels are fixed by position. They are never read from the snapshot,
+// so a corrupted label cannot reach the charts or the README alt text.
+export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
 // Removes bundled Capri sprite payloads, which are base64 and can spell any
 // word. Only an <image> href that exactly matches a bundled PNG is removed;
 // every other payload stays in place and is checked like ordinary markup.
