@@ -13,7 +13,7 @@ import { hash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { findBrokenValue, stripSprites, validateStats } from "./guards.mjs";
+import { findBrokenValue, isDirectRun, stripSprites, validateStats } from "./guards.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -224,7 +224,7 @@ export function auditRepo(rootDir = ROOT) {
   return { svgCount: svgs.length, issues };
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isDirectRun(import.meta.url)) {
   const res = auditRepo(ROOT);
   if (res.issues.length) {
     console.error(`SVG/Privacy audit FAILED (${res.issues.length} issue(s) across ${res.svgCount} SVGs):`);

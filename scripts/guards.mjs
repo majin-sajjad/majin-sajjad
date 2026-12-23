@@ -3,6 +3,21 @@
  * published output by exactly the same rules.
  */
 
+import { realpathSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+
+// True when the given module is the script Node was started with. Both paths
+// are resolved through symlinks: Node reports the real path of the module but
+// keeps the name it was invoked by, so a plain comparison skips a symlinked run.
+export function isDirectRun(moduleUrl) {
+  if (!process.argv[1]) return false;
+  try {
+    return realpathSync(process.argv[1]) === realpathSync(fileURLToPath(moduleUrl));
+  } catch {
+    return false;
+  }
+}
+
 // Month labels are fixed by position. They are never read from the snapshot,
 // so a corrupted label cannot reach the charts or the README alt text.
 export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
