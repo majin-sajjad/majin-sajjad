@@ -3,9 +3,28 @@ import assert from "node:assert/strict";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const root = new URL("../", import.meta.url);
-const { year, totals, monthly, calendar } = JSON.parse(
-  readFileSync(new URL("data/stats.json", root), "utf8"),
-);
+const stats = JSON.parse(readFileSync(new URL("data/stats.json", root), "utf8"));
+// A degenerate snapshot (empty year, missing months, bad numbers) must still
+// render plain zeros. Every figure below reads from these normalized values.
+const count = (value) => (Number.isFinite(value) && value > 0 ? value : 0);
+const year = Number.isInteger(stats.year) ? stats.year : new Date().getUTCFullYear();
+const peakDay = stats.totals?.peakDay ?? {};
+const totals = {
+  year: count(stats.totals?.year),
+  rolling12m: count(stats.totals?.rolling12m),
+  activeDays: count(stats.totals?.activeDays),
+  longestStreak: count(stats.totals?.longestStreak),
+  peakDay: {
+    date: Number.isNaN(Date.parse(peakDay.date)) ? `${year}-01-01` : peakDay.date,
+    count: count(peakDay.count),
+  },
+};
+const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const monthly = monthNames.map((name, i) => {
+  const entry = Array.isArray(stats.monthly) ? stats.monthly[i] : null;
+  return { month: typeof entry?.month === "string" ? entry.month : name, total: count(entry?.total) };
+});
+const calendar = stats.calendar;
 const number = new Intl.NumberFormat("en-US").format;
 const month = new Intl.DateTimeFormat("en-US", { month: "short", timeZone: "UTC" }).format;
 const px = (n) => +n.toFixed(2);
@@ -645,7 +664,11 @@ mkdirSync(new URL("assets/", root), { recursive: true });
 for (const [mode, theme] of Object.entries(themes)) {
   for (const render of [hero, arcade, arsenal]) {
     const path = `assets/${render.name}-${mode}.svg`;
-    writeFileSync(new URL(path, root), render(theme, mode === "dark"));
+    const markup = render(theme, mode === "dark");
+    // Sprite payloads are base64 and can spell anything, so check around them.
+    assert(!/\b(?:NaN|Infinity|undefined)\b/.test(markup.replace(/base64,[A-Za-z0-9+/=]+/g, "")),
+      `${path} would contain a non-finite or undefined value`);
+    writeFileSync(new URL(path, root), markup);
     console.log(`Generated ${path}`);
   }
 }
