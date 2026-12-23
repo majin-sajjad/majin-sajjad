@@ -1,14 +1,15 @@
 #!/usr/bin/env node
 import assert from "node:assert/strict";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { MONTHS, findBrokenValue, stripSprites } from "./guards.mjs";
+import { MONTHS, findBrokenValue, isCalendarDate, isYear, stripSprites } from "./guards.mjs";
 
 const root = new URL("../", import.meta.url);
-const stats = JSON.parse(readFileSync(new URL("data/stats.json", root), "utf8"));
+const snapshot = JSON.parse(readFileSync(new URL("data/stats.json", root), "utf8"));
+const stats = snapshot !== null && typeof snapshot === "object" ? snapshot : {};
 // A degenerate snapshot (empty year, missing months, bad numbers) must still
 // render plain zeros. Every figure below reads from these normalized values.
-const count = (value) => (Number.isFinite(value) && value > 0 ? value : 0);
-const year = Number.isInteger(stats.year) ? stats.year : new Date().getUTCFullYear();
+const count = (value) => (Number.isSafeInteger(value) && value > 0 ? value : 0);
+const year = isYear(stats.year) ? stats.year : new Date().getUTCFullYear();
 const peakDay = stats.totals?.peakDay ?? {};
 const totals = {
   year: count(stats.totals?.year),
@@ -16,7 +17,8 @@ const totals = {
   activeDays: count(stats.totals?.activeDays),
   longestStreak: count(stats.totals?.longestStreak),
   peakDay: {
-    date: Number.isNaN(Date.parse(peakDay.date)) ? `${year}-01-01` : peakDay.date,
+    // An impossible or wrong-year date would print as a different day.
+    date: isCalendarDate(peakDay.date) && peakDay.date.startsWith(`${year}-`) ? peakDay.date : `${year}-01-01`,
     count: count(peakDay.count),
   },
 };
@@ -24,7 +26,7 @@ const monthly = MONTHS.map((name, i) => {
   const entry = Array.isArray(stats.monthly) ? stats.monthly[i] : null;
   return { month: name, total: count(entry?.total) };
 });
-const calendar = stats.calendar;
+const calendar = { weeks: Array.isArray(stats.calendar?.weeks) ? stats.calendar.weeks.filter(Array.isArray) : [] };
 const number = new Intl.NumberFormat("en-US").format;
 const month = new Intl.DateTimeFormat("en-US", { month: "short", timeZone: "UTC" }).format;
 const px = (n) => +n.toFixed(2);

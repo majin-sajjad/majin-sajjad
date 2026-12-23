@@ -13,7 +13,7 @@ import { hash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { MONTHS, findBrokenValue, stripSprites } from "./guards.mjs";
+import { findBrokenValue, stripSprites, validateStats } from "./guards.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -109,31 +109,7 @@ function checkStats(rootDir, issues) {
     issues.push({ file, message: "Missing or unreadable stats snapshot" });
     return;
   }
-  const { totals = {}, monthly } = stats;
-  const fail = message => issues.push({ file, message });
-  const counts = {
-    "totals.year": totals.year,
-    "totals.rolling12m": totals.rolling12m,
-    "totals.activeDays": totals.activeDays,
-    "totals.longestStreak": totals.longestStreak,
-    "totals.peakDay.count": totals.peakDay?.count,
-  };
-  if (!Number.isInteger(stats.year)) fail("year must be a whole number");
-  if (!Array.isArray(monthly) || monthly.length !== 12) {
-    fail("Expected exactly 12 monthly totals");
-  } else {
-    monthly.forEach((entry, i) => {
-      counts[`monthly[${i}].total`] = entry?.total;
-      if (entry?.month !== MONTHS[i]) fail(`monthly[${i}].month must be "${MONTHS[i]}"`);
-    });
-  }
-  for (const [name, value] of Object.entries(counts)) {
-    if (!Number.isFinite(value) || value < 0) fail(`${name} must be a finite, non-negative number`);
-  }
-  // An empty year would publish a blank profile. The fetcher falls back to
-  // the last full year, so zero here means the snapshot is broken.
-  if (!(totals.year > 0)) fail("totals.year must be greater than zero");
-  if (Number.isNaN(Date.parse(totals.peakDay?.date))) fail("totals.peakDay.date must be a date");
+  for (const message of validateStats(stats)) issues.push({ file, message });
 }
 
 export function auditRepo(rootDir = ROOT) {
