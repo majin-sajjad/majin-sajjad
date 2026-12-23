@@ -48,8 +48,18 @@ const BROKEN_VALUE = new RegExp(
   `(?<![A-Za-z])[MLHVCSQTAZmlhvcsqtaz]?${BROKEN}${UNIT}?(?![A-Za-z])(?!-[A-Za-z])`,
 );
 
+// Path data holds only command letters and numbers, and the next command may
+// follow a number directly (VNaNL260). Inside a d attribute none of the three
+// words can be legitimate, so they are matched there with no boundary rule.
+const PATH_DATA = /(?<![\w:-])d\s*=\s*(?:"([^"]*)"|'([^']*)')/g;
+const BROKEN_IN_PATH = new RegExp(BROKEN);
+
 // Returns the first broken value in the text, or null.
 export function findBrokenValue(content) {
+  for (const [, double, single] of content.matchAll(PATH_DATA)) {
+    const broken = (double ?? single).match(BROKEN_IN_PATH);
+    if (broken) return broken[0];
+  }
   return content.match(BROKEN_VALUE)?.[0] ?? null;
 }
 
