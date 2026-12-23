@@ -202,7 +202,7 @@ ${sprite("body-attentive", 45, 179, 276, "listen")}
 ${sprite("body-mouth-wide", 45, 179, 276, "speak", false)}
 ${sprite("body-happy", 45, 179, 276, "smile", false)}
 </g>
-${bubble(["orca::fork -> agents live.", "worktrees isolated [0x00]"])}
+${bubble(["orca::fork -> panes live.", "worktrees isolated [0x00]"])}
 </g>
 <g class="wall" opacity="0">
 <path d="M24 170V418" stroke="${cyan}" stroke-width="3"/>
@@ -240,8 +240,8 @@ function scope(t) {
 function dossier(t) {
   const fields = [
     ["Sys.Identity", "founder // Agency DevWorks [0x01]", t.ink],
-    ["Ops.Focus", "ai.agents :: cysec :: macos / rust", t.ink],
-    ["Exec.Orca", "fork(worktrees) -> agents::parallel", t.ink],
+    ["Ops.Focus", "systems :: cysec :: macos / rust", t.ink],
+    ["Exec.Orca", "fork(worktrees) -> exec::parallel", t.ink],
     ["Init.Capri", "daemon(60fps, rust/macos) -> 200 OK", t.ink],
     ["ERR::CYSEC", "0xOFF | 0xDEF :: rev_eng, pcap, harden", t.crimson],
   ];
@@ -274,7 +274,7 @@ ${swatches.join("\n")}`;
 function prompt(t) {
   const commands = [
     "capri --daemon --status",
-    "orca worktree dispatch --all",
+    "orca worktree fork --all",
     "cargo build --release --target aarch64-apple-darwin",
     "tcpdump -i en0 -n 'tcp[tcpflags] & tcp-syn != 0'",
     "capri --goodnight",
@@ -527,8 +527,8 @@ ${streams.join("\n")}
 <text x="473" y="252" fill="${acid}" font-size="11" letter-spacing="1.4" font-weight="bold">ORCA // FORK_ENGINE [0x04]</text>
 <path d="M726 248.5H814" stroke="#1c4a35"/>
 <path d="M792 252l5 -7m3 7 5 -7m3 7 5 -7" stroke="${acid}" stroke-width="3"/>
-<text x="448" y="287" font-size="19.5" letter-spacing=".8" font-weight="bold" fill="#e6edf3">PARALLEL AGENT ENGINE</text>
-<text x="449" y="311" font-size="11.5" textLength="360" lengthAdjust="spacingAndGlyphs" fill="#7ef2a6">fork(worktrees) · isolate(agents) · ipc::local</text>
+<text x="448" y="287" font-size="19.5" letter-spacing=".8" font-weight="bold" fill="#e6edf3">PARALLEL WORKTREE ENGINE</text>
+<text x="449" y="311" font-size="11.5" textLength="360" lengthAdjust="spacingAndGlyphs" fill="#7ef2a6">fork(worktrees) · isolate(panes) · ipc::local</text>
 </g>`;
 }
 
@@ -616,8 +616,8 @@ ${paths.map(({ fill, d }) => `<path fill="${fill}" d="${d}"/>`).join("\n")}
 
 function loadout(t) {
   const rows = [
-    [t.bull, "0x01", "ORCA::FORK", "parallel agent workflows, isolated worktrees &amp; mcp"],
-    [t.bull, "0x02", "SYS::DARWIN", "native macos apps, 60fps rust daemons &amp; local ipc"],
+    [t.bull, "0x01", "ORCA::FORK", "isolated git worktrees, multiplexed ptys &amp; local ipc"],
+    [t.bull, "0x02", "SYS::DARWIN", "native macos apps, 60fps rust daemons &amp; low-level os"],
     [t.crimson, "ERR", "CYSEC::403", "0xOFF &amp;&amp; 0xDEF :: reversing, threat_ops &amp; hardening"],
     [t.bull, "200", "NET::EDGE", "full-stack platforms, edge workers &amp; live webrtc"],
   ];
@@ -652,9 +652,9 @@ for (const [mode, theme] of Object.entries(themes)) {
 
 // GitHub exposes the picture's HTML alternative to screen readers.
 const descriptions = {
-  hero: `majin-sajjad@github. Founder and systems architect. AI agent systems, offensive and defensive CySec, macOS and Rust engineering. Capri monitors Orca worktrees. ${number(totals.year)} contributions across ${totals.activeDays} active days in ${year}.`,
-  arcade: `Commit grid. Four signals sweep 52 weeks of contributions above the wireframe Orca. The parallel agent engine runs concurrent agents in isolated worktrees. In ${year}, ${totals.activeDays} active days, a ${totals.longestStreak}-day best streak and a peak of ${number(totals.peakDay.count)} on ${peakDate}. ${number(totals.rolling12m)} contributions over the last 12 months.`,
-  arsenal: `Monthly bullish candlestick chart for ${year}. ${monthly.map(m => m.month + " " + number(m.total)).join(", ")}. ORCA::FORK parallel agents, SYS::DARWIN macOS and Rust, CYSEC::403 offensive and defensive security, NET::EDGE distributed platforms and real-time voice.`,
+  hero: `majin-sajjad@github. Founder and systems architect. Distributed systems, offensive and defensive CySec, macOS and Rust engineering. Capri monitors Orca worktrees. ${number(totals.year)} contributions across ${totals.activeDays} active days in ${year}.`,
+  arcade: `Commit grid. Four signals sweep 52 weeks of contributions above the wireframe Orca. The parallel worktree engine runs concurrent panes in isolated sandboxes. In ${year}, ${totals.activeDays} active days, a ${totals.longestStreak}-day best streak and a peak of ${number(totals.peakDay.count)} on ${peakDate}. ${number(totals.rolling12m)} contributions over the last 12 months.`,
+  arsenal: `Monthly bullish candlestick chart for ${year}. ${monthly.map(m => m.month + " " + number(m.total)).join(", ")}. ORCA::FORK isolated worktrees, SYS::DARWIN macOS and Rust, CYSEC::403 offensive and defensive security, NET::EDGE distributed platforms and real-time voice.`,
 };
 const readme = new URL("README.md", root);
 const markdown = readFileSync(readme, "utf8");

@@ -46,7 +46,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <circle cx="24" cy="23" r="3.5" fill="#1CFF7A" stroke="#007346"/>
 <g class="mono" font-weight="bold">
 <text x="40" y="28" font-size="14">COMMIT_GRID <tspan fill="#007346">//</tspan> 52W SWEEP</text>
-<text x="828" y="27.5" font-size="12" text-anchor="end" fill="#425965">2026: <tspan fill="#007346">18,074</tspan> · 12M: <tspan fill="#070a10">18,115</tspan> · PEAK: <tspan fill="#895000">589</tspan> · STREAK: <tspan fill="#02698c">41D</tspan></text>
+<text x="828" y="27.5" font-size="12" text-anchor="end" fill="#425965">2026: <tspan fill="#007346">18,135</tspan> · 12M: <tspan fill="#070a10">18,176</tspan> · PEAK: <tspan fill="#895000">589</tspan> · STREAK: <tspan fill="#02698c">41D</tspan></text>
 </g>
 <path d="M15 56L25 46H833V203L823 213H15Z" fill="#070a10" stroke="#20394a"/>
 <path d="M16 87V56L25 47H104M730 212H823L832 203V172" fill="none" stroke="#22D3EE" stroke-width="1.6"/>
@@ -62,7 +62,6 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="36" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-5860ms"><rect x="36" y="174" width="11" height="11"/></g>
 <rect x="51" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-24880ms"><rect x="51" y="60" width="11" height="11"/></g>
 <rect x="51" y="79" width="11" height="11" fill="#111827"/>
 <rect x="51" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-18520ms"><rect x="51" y="98" width="11" height="11"/></g>
@@ -114,8 +113,8 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="126" y="60" width="11" height="11" fill="#111827"/>
 <rect x="126" y="79" width="11" height="11" fill="#111827"/>
 <rect x="126" y="98" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-18220ms"><rect x="126" y="98" width="11" height="11"/></g>
 <rect x="126" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-12700ms"><rect x="126" y="117" width="11" height="11"/></g>
 <rect x="126" y="136" width="11" height="11" fill="#111827"/>
 <rect x="126" y="155" width="11" height="11" fill="#111827"/>
 <rect x="126" y="174" width="11" height="11" fill="#111827"/>
@@ -123,7 +122,6 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="141" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-24520ms"><rect x="141" y="60" width="11" height="11"/></g>
 <rect x="141" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-19120ms"><rect x="141" y="79" width="11" height="11"/></g>
 <rect x="141" y="98" width="11" height="11" fill="#111827"/>
 <rect x="141" y="117" width="11" height="11" fill="#111827"/>
 <rect x="141" y="136" width="11" height="11" fill="#111827"/>
@@ -708,7 +706,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="801" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-9040ms"><rect x="801" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="801" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-2800ms"><rect x="801" y="174" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-2800ms"><rect x="801" y="174" width="11" height="11"/></g>
 <g clip-path="url(#lane)"><g class="runner" style="--lag:-25140ms" transform="translate(641.5 65.5)">
 <g class="facing">
 <rect x="-12" y="-8" width="24" height="16" fill="#070a10" opacity=".85"/>
@@ -825,7 +823,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text x="473" y="252" fill="#1CFF7A" font-size="11" letter-spacing="1.4" font-weight="bold">ORCA // FORK_ENGINE [0x04]</text>
 <path d="M726 248.5H814" stroke="#1c4a35"/>
 <path d="M792 252l5 -7m3 7 5 -7m3 7 5 -7" stroke="#1CFF7A" stroke-width="3"/>
-<text x="448" y="287" font-size="19.5" letter-spacing=".8" font-weight="bold" fill="#e6edf3">PARALLEL AGENT ENGINE</text>
-<text x="449" y="311" font-size="11.5" textLength="360" lengthAdjust="spacingAndGlyphs" fill="#7ef2a6">fork(worktrees) · isolate(agents) · ipc::local</text>
+<text x="448" y="287" font-size="19.5" letter-spacing=".8" font-weight="bold" fill="#e6edf3">PARALLEL WORKTREE ENGINE</text>
+<text x="449" y="311" font-size="11.5" textLength="360" lengthAdjust="spacingAndGlyphs" fill="#7ef2a6">fork(worktrees) · isolate(panes) · ipc::local</text>
 </g>
 </svg>
