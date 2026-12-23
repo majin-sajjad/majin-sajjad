@@ -8,17 +8,27 @@ import { execSync } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { MONTHS, isDirectRun } from "./guards.mjs";
+import { MONTHS, isDirectRun, isYear } from "./guards.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
 const OUT_FILE = resolve(ROOT, "data/stats.json");
 
 const LOGIN = process.env.GH_USERNAME || "majin-sajjad";
+const MIN_ACTIVE_DAYS = 14;
+
 // An explicit STATS_YEAR always wins. Without it the current UTC year is used,
 // unless it is still too young to fill the profile (see MIN_ACTIVE_DAYS).
-const EXPLICIT_YEAR = process.env.STATS_YEAR ? Number(process.env.STATS_YEAR) : null;
-const MIN_ACTIVE_DAYS = 14;
+// Unset and empty both mean "not given". Anything else must be exactly four
+// digits, with no spaces, signs, decimals, exponents or hex.
+export function parseStatsYear(raw) {
+  if (raw === undefined || raw === "") return null;
+  const year = /^\d{4}$/.test(raw) ? Number(raw) : NaN;
+  if (!isYear(year)) {
+    throw new Error(`STATS_YEAR must be a four-digit year from 2008 to 2100, got ${JSON.stringify(raw)}`);
+  }
+  return year;
+}
 
 function getToken() {
   if (process.env.GH_STATS_TOKEN) return process.env.GH_STATS_TOKEN.trim();
@@ -97,9 +107,13 @@ function loadYear(year) {
   return fetchGraphQL(getToken(), buildQuery(year));
 }
 
-export async function main({ now = new Date(), explicitYear = EXPLICIT_YEAR, load = loadYear } = {}) {
-  if (explicitYear !== null && !Number.isInteger(explicitYear)) {
-    throw new Error(`STATS_YEAR must be a whole year, got "${process.env.STATS_YEAR}"`);
+export async function main({
+  now = new Date(),
+  explicitYear = parseStatsYear(process.env.STATS_YEAR),
+  load = loadYear,
+} = {}) {
+  if (explicitYear !== null && !isYear(explicitYear)) {
+    throw new Error(`explicitYear must be a whole year from 2008 to 2100, got ${JSON.stringify(explicitYear)}`);
   }
   const today = now.toISOString().slice(0, 10);
   let year = explicitYear ?? now.getUTCFullYear();
