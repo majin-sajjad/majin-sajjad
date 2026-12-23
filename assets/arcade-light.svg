@@ -46,7 +46,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <circle cx="24" cy="23" r="3.5" fill="#1CFF7A" stroke="#007346"/>
 <g class="mono" font-weight="bold">
 <text x="40" y="28" font-size="14">COMMIT_GRID <tspan fill="#007346">//</tspan> 52W SWEEP</text>
-<text x="828" y="27.5" font-size="12" text-anchor="end" fill="#425965">2026: <tspan fill="#007346">18,137</tspan> · 12M: <tspan fill="#070a10">18,178</tspan> · PEAK: <tspan fill="#895000">589</tspan> · STREAK: <tspan fill="#02698c">41D</tspan></text>
+<text x="828" y="27.5" font-size="12" text-anchor="end" fill="#425965">2026: <tspan fill="#007346">18,339</tspan> · 12M: <tspan fill="#070a10">18,380</tspan> · PEAK: <tspan fill="#895000">589</tspan> · STREAK: <tspan fill="#02698c">41D</tspan></text>
 </g>
 <path d="M15 56L25 46H833V203L823 213H15Z" fill="#070a10" stroke="#20394a"/>
 <path d="M16 87V56L25 47H104M730 212H823L832 203V172" fill="none" stroke="#22D3EE" stroke-width="1.6"/>
@@ -703,12 +703,13 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="801" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-15520ms"><rect x="801" y="98" width="11" height="11"/></g>
 <rect x="801" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-15400ms"><rect x="801" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-15400ms"><rect x="801" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="801" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-9160ms"><rect x="801" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="801" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-9040ms"><rect x="801" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-9040ms"><rect x="801" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="801" y="174" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-2800ms"><rect x="801" y="174" width="11" height="11"/></g>
 <g clip-path="url(#lane)"><g class="runner" style="--lag:-25140ms" transform="translate(641.5 65.5)">
 <g class="facing">
 <rect x="-12" y="-8" width="24" height="16" fill="#070a10" opacity=".85"/>
