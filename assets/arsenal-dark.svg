@@ -108,10 +108,10 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text y="305" font-size="11.5" fill="#86b99a">Nov</text>
 </g>
 <g transform="translate(395.75 0)" text-anchor="middle">
-<line x1="0" y1="164.86" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
-<path d="M0 278v-102.14" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
-<path d="M0 278v-102.14" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="158.86" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">1,730</text>
+<line x1="0" y1="149.15" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
+<path d="M0 278v-117.85" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
+<path d="M0 278v-117.85" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
+<text y="143.15" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">1,996</text>
 <text y="305" font-size="11.5" fill="#86b99a">Dec</text>
 </g>
 </g><g transform="translate(438.5 .5)">
