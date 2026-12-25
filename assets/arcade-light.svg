@@ -46,7 +46,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <circle cx="24" cy="23" r="3.5" fill="#1CFF7A" stroke="#007346"/>
 <g class="mono" font-weight="bold">
 <text x="40" y="28" font-size="14">COMMIT_GRID <tspan fill="#007346">//</tspan> 52W SWEEP</text>
-<text x="828" y="27.5" font-size="12" text-anchor="end" fill="#425965">2026: <tspan fill="#007346">19,120</tspan> · 12M: <tspan fill="#070a10">19,161</tspan> · PEAK: <tspan fill="#895000">589</tspan> · STREAK: <tspan fill="#02698c">41D</tspan></text>
+<text x="828" y="27.5" font-size="12" text-anchor="end" fill="#425965">2026: <tspan fill="#007346">19,121</tspan> · 12M: <tspan fill="#070a10">19,162</tspan> · PEAK: <tspan fill="#895000">589</tspan> · STREAK: <tspan fill="#02698c">41D</tspan></text>
 </g>
 <path d="M15 56L25 46H833V203L823 213H15Z" fill="#070a10" stroke="#20394a"/>
 <path d="M16 87V56L25 47H104M730 212H823L832 203V172" fill="none" stroke="#22D3EE" stroke-width="1.6"/>
