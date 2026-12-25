@@ -5,13 +5,15 @@
  * - Valid <svg> root with explicit viewBox and width/height
  * - Zero <script>, zero <foreignObject>, zero inline JS event handlers (on*=)
  * - Zero external http(s):// fetches or @import rules (blocked by GitHub CSP/Camo)
- * - Zero banned private/client terms (strict public privacy firewall)
+ * - Zero banned private/client terms (strict public privacy firewall), docs/ included
+ * - Zero NaN, Infinity or undefined in published output, and a sane stats snapshot
  */
 
 import { hash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { findBrokenValue, isDirectRun, stripSprites, validateStats } from "./guards.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -50,6 +52,12 @@ const restricted = new Set([
   "73984b27088dd0b041419e14a76602c0bb421798764489ca5fbdac3a046bf066",
 ]);
 
+// Invisible characters and separators must not hide a name: a restricted name
+// split by a dot, slash, line break or zero-width space is still that name.
+const INVISIBLE = /[\u00AD\u034F\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\uFEFF]/g;
+const SEPARATORS = /[\s_\-./\\]+/;
+const PHRASES = new RegExp(`[a-z]+(?:${SEPARATORS.source}[a-z]+)*`, "g");
+
 function checkPrivacy(file, content, issues) {
   // The public credit is authorized only in the hero and its generator.
   if (file === "scripts/build-profile.mjs" || /^assets\/hero-(dark|light)\.svg$/.test(file)) {
@@ -58,9 +66,10 @@ function checkPrivacy(file, content, issues) {
       line => hash("sha256", line) === credit ? " " : line);
   }
   // Only the exact, lowercase public handle may contain the private name.
-  const phrases = content.replace(/(?<!\w)majin-sajjad\b/g, " ").toLowerCase().match(/[a-z]+(?:[ _-]+[a-z]+)*/g) ?? [];
+  const phrases = content.normalize("NFKC").replace(INVISIBLE, "")
+    .replace(/(?<!\w)majin-sajjad\b/g, " ").toLowerCase().match(PHRASES) ?? [];
   for (const phrase of new Set(phrases)) {
-    const words = phrase.split(/[ _-]+/);
+    const words = phrase.split(SEPARATORS);
     const compact = words.join("");
     const matches = word => restricted.has(hash("sha256", word));
     let found = words.some(word => word.length <= 3 && matches(word));
@@ -79,22 +88,49 @@ function checkPrivacy(file, content, issues) {
   }
 }
 
-function walkSvgs(dir, out = []) {
+// Lists files under dir whose names match the pattern. A missing directory
+// is normal and yields nothing. Any other failure is reported, because an
+// unreadable folder must never count as a clean one.
+function walk(rootDir, dir, pattern, issues, out = []) {
+  let entries;
   try {
-    for (const ent of readdirSync(dir, { withFileTypes: true })) {
-      const p = join(dir, ent.name);
-      if (ent.isDirectory()) walkSvgs(p, out);
-      else if (ent.isFile() && ent.name.endsWith(".svg")) out.push(p);
+    entries = readdirSync(dir, { withFileTypes: true });
+  } catch (error) {
+    if (error.code !== "ENOENT") {
+      issues.push({ file: dir.slice(rootDir.length + 1), message: `Cannot read directory (${error.code})` });
     }
-  } catch {
-    // assets/ may not exist yet
+    return out;
+  }
+  for (const ent of entries) {
+    const p = join(dir, ent.name);
+    if (ent.isDirectory()) walk(rootDir, p, pattern, issues, out);
+    else if ((ent.isFile() || ent.isSymbolicLink()) && pattern.test(ent.name)) out.push(p);
   }
   return out;
 }
 
+// A broken number must never reach the public profile.
+function checkValues(file, content, issues) {
+  const broken = findBrokenValue(content);
+  if (broken) issues.push({ file, message: `Output contains the broken value "${broken}"` });
+}
+
+function checkStats(rootDir, issues) {
+  const file = "data/stats.json";
+  let stats;
+  try {
+    stats = JSON.parse(readFileSync(join(rootDir, file), "utf8"));
+  } catch {
+    issues.push({ file, message: "Missing or unreadable stats snapshot" });
+    return;
+  }
+  for (const message of validateStats(stats)) issues.push({ file, message });
+}
+
 export function auditRepo(rootDir = ROOT) {
   const issues = [];
-  const svgs = walkSvgs(join(rootDir, "assets"));
+  const svgs = walk(rootDir, join(rootDir, "assets"), /\.svg$/, issues);
+  checkStats(rootDir, issues);
   const expected = new Map();
   for (const [panel, height] of Object.entries(panels)) {
     for (const theme of themes) {
@@ -111,11 +147,20 @@ export function auditRepo(rootDir = ROOT) {
     const rel = join("scripts", file);
     checkPrivacy(rel, readFileSync(join(rootDir, rel), "utf8"), issues);
   }
+  for (const file of walk(rootDir, join(rootDir, "docs"), /\.mdx?$/i, issues)) {
+    const rel = file.slice(rootDir.length + 1);
+    try {
+      checkPrivacy(rel, readFileSync(file, "utf8"), issues);
+    } catch (error) {
+      issues.push({ file: rel, message: `Cannot read file (${error.code})` });
+    }
+  }
 
   const readmePath = join(rootDir, "README.md");
   try {
     const readme = readFileSync(readmePath, "utf8");
     checkPrivacy("README.md", readme, issues);
+    checkValues("README.md", readme, issues);
     const pictures = readme.match(/<picture\b[^>]*>[\s\S]*?<\/picture>/gi) ?? [];
     if (pictures.length !== Object.keys(panels).length) {
       issues.push({ file: "README.md", message: "Expected one picture per panel" });
@@ -168,16 +213,8 @@ export function auditRepo(rootDir = ROOT) {
     }
     // Compressed PNG bytes can spell arbitrary words. Only exempt exact matches
     // to the bundled artwork inside an image href, never text or comments.
-    const markup = content.replace(
-      /(<image\b[^>]*?\s(?:xlink:)?href\s*=\s*)(["'])([^"']*)\2/gi,
-      (attr, prefix, quote, uri) => {
-        if (!uri.startsWith("data:image/png;base64,iVBORw0KGgo") || !spriteUris.has(uri)) {
-          issues.push({ file: rel, message: "Image source is not a bundled Capri sprite" });
-          return attr;
-        }
-        return prefix + quote + quote;
-      },
-    );
+    const markup = stripSprites(content, spriteUris,
+      () => issues.push({ file: rel, message: "Image source is not a bundled Capri sprite" }));
     if (/\bon[a-z]+\s*=/i.test(content)) {
       issues.push({ file: rel, message: "Inline event handler (on*=) is stripped by GitHub" });
     }
@@ -200,12 +237,13 @@ export function auditRepo(rootDir = ROOT) {
       issues.push({ file: rel, message: "SVG must be smaller than 900 KB" });
     }
     checkPrivacy(rel, markup, issues);
+    checkValues(rel, markup, issues);
   }
 
   return { svgCount: svgs.length, issues };
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isDirectRun(import.meta.url)) {
   const res = auditRepo(ROOT);
   if (res.issues.length) {
     console.error(`SVG/Privacy audit FAILED (${res.issues.length} issue(s) across ${res.svgCount} SVGs):`);

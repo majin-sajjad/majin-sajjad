@@ -8,13 +8,27 @@ import { execSync } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { MONTHS, isDirectRun, isYear } from "./guards.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
 const OUT_FILE = resolve(ROOT, "data/stats.json");
 
 const LOGIN = process.env.GH_USERNAME || "majin-sajjad";
-const YEAR = Number(process.env.STATS_YEAR || new Date().getUTCFullYear());
+const MIN_ACTIVE_DAYS = 14;
+
+// An explicit STATS_YEAR always wins. Without it the current UTC year is used,
+// unless it is still too young to fill the profile (see MIN_ACTIVE_DAYS).
+// Unset and empty both mean "not given". Anything else must be exactly four
+// digits, with no spaces, signs, decimals, exponents or hex.
+export function parseStatsYear(raw) {
+  if (raw === undefined || raw === "") return null;
+  const year = /^\d{4}$/.test(raw) ? Number(raw) : NaN;
+  if (!isYear(year)) {
+    throw new Error(`STATS_YEAR must be a four-digit year from 2008 to 2100, got ${JSON.stringify(raw)}`);
+  }
+  return year;
+}
 
 function getToken() {
   if (process.env.GH_STATS_TOKEN) return process.env.GH_STATS_TOKEN.trim();
@@ -42,12 +56,11 @@ async function fetchGraphQL(token, query) {
   return json.data;
 }
 
-async function main() {
-  const token = getToken();
-  const fromIso = `${YEAR}-01-01T00:00:00Z`;
-  const toIso = `${YEAR}-12-31T23:59:59Z`;
+function buildQuery(year) {
+  const fromIso = `${year}-01-01T00:00:00Z`;
+  const toIso = `${year}-12-31T23:59:59Z`;
 
-  const query = `{
+  return `{
     user(login: "${LOGIN}") {
       login
       createdAt
@@ -79,13 +92,43 @@ async function main() {
       }
     }
   }`;
+}
 
-  const data = await fetchGraphQL(token, query);
-  const user = data.user;
+// A new year starts empty. Until it has MIN_ACTIVE_DAYS active days the
+// profile keeps showing the last full year instead of a near-zero board.
+export function isTooYoung(yearCalendar, today) {
+  const activeDays = yearCalendar.weeks
+    .flatMap((w) => w.contributionDays)
+    .filter((d) => d.date <= today && d.contributionCount > 0).length;
+  return !(yearCalendar.totalContributions > 0) || activeDays < MIN_ACTIVE_DAYS;
+}
+
+function loadYear(year) {
+  return fetchGraphQL(getToken(), buildQuery(year));
+}
+
+export async function main({
+  now = new Date(),
+  explicitYear = parseStatsYear(process.env.STATS_YEAR),
+  load = loadYear,
+} = {}) {
+  if (explicitYear !== null && !isYear(explicitYear)) {
+    throw new Error(`explicitYear must be a whole year from 2008 to 2100, got ${JSON.stringify(explicitYear)}`);
+  }
+  const today = now.toISOString().slice(0, 10);
+  let year = explicitYear ?? now.getUTCFullYear();
+  let { user } = await load(year);
+  if (explicitYear === null && isTooYoung(user.yearCal.contributionCalendar, today)) {
+    const prior = (await load(year - 1)).user;
+    // A brand-new account has no earlier year worth showing.
+    if (prior.yearCal.contributionCalendar.totalContributions > 0) {
+      user = prior;
+      year -= 1;
+    }
+  }
   const yearWeeks = user.yearCal.contributionCalendar.weeks;
   const rollingWeeks = user.rollingCal.contributionCalendar.weeks;
 
-  const today = new Date().toISOString().slice(0, 10);
   const yearDays = yearWeeks.flatMap((w) => w.contributionDays);
   const pastOrToday = yearDays.filter((d) => d.date <= today);
   // Rolling windows and ongoing streaks can start in the previous year.
@@ -94,7 +137,7 @@ async function main() {
   const activeDays = pastOrToday.filter((d) => d.contributionCount > 0).length;
   const peakDay = pastOrToday.reduce(
     (best, d) => (d.contributionCount > best.contributionCount ? d : best),
-    { date: `${YEAR}-01-01`, contributionCount: 0 }
+    { date: `${year}-01-01`, contributionCount: 0 }
   );
 
   let longestStreak = 0;
@@ -119,10 +162,9 @@ async function main() {
     else break;
   }
 
-  // Monthly totals for YEAR
-  const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const monthly = monthNames.map((label, idx) => {
-    const prefix = `${YEAR}-${String(idx + 1).padStart(2, "0")}`;
+  // Monthly totals for the selected year
+  const monthly = MONTHS.map((label, idx) => {
+    const prefix = `${year}-${String(idx + 1).padStart(2, "0")}`;
     const total = yearDays
       .filter((d) => d.date.startsWith(prefix))
       .reduce((acc, d) => acc + d.contributionCount, 0);
@@ -137,13 +179,13 @@ async function main() {
   const rollingTotal = user.rollingCal.contributionCalendar.totalContributions;
   const avgPerActiveDay = activeDays ? Math.round(yearTotal / activeDays) : 0;
 
-  const endOfYear = new Date(`${YEAR}-12-31T23:59:59Z`);
-  const daysLeftInYear = Math.max(0, Math.ceil((endOfYear - new Date()) / 86400000));
+  const endOfYear = new Date(`${year}-12-31T23:59:59Z`);
+  const daysLeftInYear = Math.max(0, Math.ceil((endOfYear - now) / 86400000));
 
   const payload = {
-    generatedAt: new Date().toISOString(),
+    generatedAt: now.toISOString(),
     login: user.login,
-    year: YEAR,
+    year,
     totals: {
       year: yearTotal,
       rolling12m: rollingTotal,
@@ -175,11 +217,13 @@ async function main() {
   mkdirSync(dirname(OUT_FILE), { recursive: true });
   writeFileSync(OUT_FILE, JSON.stringify(payload, null, 2) + "\n", "utf8");
   console.log(
-    `Wrote ${OUT_FILE}: ${YEAR} total=${yearTotal}, rolling=${rollingTotal}, activeDays=${activeDays}, peak=${peakDay.contributionCount} (${peakDay.date}), longestStreak=${longestStreak}d, currentStreak=${currentStreak}d`
+    `Wrote ${OUT_FILE}: ${year} total=${yearTotal}, rolling=${rollingTotal}, activeDays=${activeDays}, peak=${peakDay.contributionCount} (${peakDay.date}), longestStreak=${longestStreak}d, currentStreak=${currentStreak}d`
   );
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (isDirectRun(import.meta.url)) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

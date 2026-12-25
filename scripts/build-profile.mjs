@@ -1,11 +1,32 @@
 #!/usr/bin/env node
 import assert from "node:assert/strict";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { MONTHS, findBrokenValue, isCalendarDate, isYear, stripSprites } from "./guards.mjs";
 
 const root = new URL("../", import.meta.url);
-const { year, totals, monthly, calendar } = JSON.parse(
-  readFileSync(new URL("data/stats.json", root), "utf8"),
-);
+const snapshot = JSON.parse(readFileSync(new URL("data/stats.json", root), "utf8"));
+const stats = snapshot !== null && typeof snapshot === "object" ? snapshot : {};
+// A degenerate snapshot (empty year, missing months, bad numbers) must still
+// render plain zeros. Every figure below reads from these normalized values.
+const count = (value) => (Number.isSafeInteger(value) && value > 0 ? value : 0);
+const year = isYear(stats.year) ? stats.year : new Date().getUTCFullYear();
+const peakDay = stats.totals?.peakDay ?? {};
+const totals = {
+  year: count(stats.totals?.year),
+  rolling12m: count(stats.totals?.rolling12m),
+  activeDays: count(stats.totals?.activeDays),
+  longestStreak: count(stats.totals?.longestStreak),
+  peakDay: {
+    // An impossible or wrong-year date would print as a different day.
+    date: isCalendarDate(peakDay.date) && peakDay.date.startsWith(`${year}-`) ? peakDay.date : `${year}-01-01`,
+    count: count(peakDay.count),
+  },
+};
+const monthly = MONTHS.map((name, i) => {
+  const entry = Array.isArray(stats.monthly) ? stats.monthly[i] : null;
+  return { month: name, total: count(entry?.total) };
+});
+const calendar = { weeks: Array.isArray(stats.calendar?.weeks) ? stats.calendar.weeks.filter(Array.isArray) : [] };
 const number = new Intl.NumberFormat("en-US").format;
 const month = new Intl.DateTimeFormat("en-US", { month: "short", timeZone: "UTC" }).format;
 const px = (n) => +n.toFixed(2);
@@ -193,7 +214,7 @@ ${rain()}
 <rect x="20" y="314" width="326" height="2" fill="url(#neon)"/>
 <path d="M39 320h35m216 0h37" stroke="${cyan}" stroke-dasharray="3 4" stroke-width="2"/>
 ${sprite("pose-sit-edge", 56, 158, 254, "breathe")}
-${bubble([`+${number(totals.year)} commits [200 OK]`, "daemons up. trend bullish."])}
+${bubble([`+${number(totals.year)} contribs [200 OK]`, "daemons up. trend bullish."])}
 </g>
 <g class="talk" opacity="0">
 <g transform="translate(183 304)">${ripple.join("")}</g>
@@ -641,11 +662,15 @@ function arsenal(t) {
   return svg(t, 330, leds("bull", "#4ade80", "#16a34a") + leds("peak", "#a3ff7a", "#22c55e"), velocity(t) + loadout(t));
 }
 
+const spriteUris = new Set(Object.values(sprites).map(({ dataUri }) => dataUri));
 mkdirSync(new URL("assets/", root), { recursive: true });
 for (const [mode, theme] of Object.entries(themes)) {
   for (const render of [hero, arcade, arsenal]) {
     const path = `assets/${render.name}-${mode}.svg`;
-    writeFileSync(new URL(path, root), render(theme, mode === "dark"));
+    const markup = render(theme, mode === "dark");
+    const broken = findBrokenValue(stripSprites(markup, spriteUris));
+    assert(!broken, `${path} would contain the broken value "${broken}"`);
+    writeFileSync(new URL(path, root), markup);
     console.log(`Generated ${path}`);
   }
 }
@@ -662,4 +687,6 @@ const updated = markdown.replace(
   /(<img src="assets\/(hero|arcade|arsenal)-light\.svg"[^>]*? alt=")[^"]*"/g,
   (_, prefix, panel) => `${prefix}${descriptions[panel]}"`,
 );
+const brokenText = findBrokenValue(updated);
+assert(!brokenText, `README.md would contain the broken value "${brokenText}"`);
 if (updated !== markdown) writeFileSync(readme, updated);
