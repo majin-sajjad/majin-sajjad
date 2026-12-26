@@ -46,23 +46,23 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <circle cx="24" cy="23" r="3.5" fill="#1CFF7A" stroke="#1CFF7A"/>
 <g class="mono" font-weight="bold">
 <text x="40" y="28" font-size="14">COMMIT_GRID <tspan fill="#1CFF7A">//</tspan> 52W SWEEP</text>
-<text x="828" y="27.5" font-size="12" text-anchor="end" fill="#97acc0">2026: <tspan fill="#1CFF7A">19,121</tspan> · 12M: <tspan fill="#e6edf3">19,162</tspan> · PEAK: <tspan fill="#F5C451">589</tspan> · STREAK: <tspan fill="#22D3EE">41D</tspan></text>
+<text x="828" y="27.5" font-size="12" text-anchor="end" fill="#97acc0">2026: <tspan fill="#1CFF7A">19,263</tspan> · 12M: <tspan fill="#e6edf3">19,304</tspan> · PEAK: <tspan fill="#F5C451">589</tspan> · STREAK: <tspan fill="#22D3EE">41D</tspan></text>
 </g>
 <path d="M15 56L25 46H833V203L823 213H15Z" fill="#070a10" stroke="#20394a"/>
 <path d="M16 87V56L25 47H104M730 212H823L832 203V172" fill="none" stroke="#22D3EE" stroke-width="1.6"/>
 <path d="M22 188H826" stroke="#233449" stroke-dasharray="2 4"/>
-<g class="mono" fill="#a5bbcf" font-size="10.5" text-anchor="middle"><text x="41.5" y="202">JAN</text><text x="116.5" y="202">FEB</text><text x="176.5" y="202">MAR</text><text x="236.5" y="202">APR</text><text x="296.5" y="202">MAY</text><text x="371.5" y="202">JUN</text><text x="431.5" y="202">JUL</text><text x="506.5" y="202">AUG</text><text x="566.5" y="202">SEP</text><text x="626.5" y="202">OCT</text><text x="701.5" y="202">NOV</text><text x="761.5" y="202">DEC</text></g>
+<g class="mono" fill="#a5bbcf" font-size="10.5" text-anchor="middle"><text x="41.5" y="202">JAN</text><text x="116.5" y="202">FEB</text><text x="176.5" y="202">MAR</text><text x="236.5" y="202">APR</text><text x="296.5" y="202">MAY</text><text x="371.5" y="202">JUN</text><text x="431.5" y="202">JUL</text><text x="491.5" y="202">AUG</text><text x="566.5" y="202">SEP</text><text x="626.5" y="202">OCT</text><text x="701.5" y="202">NOV</text><text x="761.5" y="202">DEC</text></g>
 <rect x="36" y="60" width="11" height="11" fill="#111827"/>
 <rect x="36" y="79" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-18700ms"><rect x="36" y="79" width="11" height="11"/></g>
 <rect x="36" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-18580ms"><rect x="36" y="98" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-18580ms"><rect x="36" y="98" width="11" height="11"/></g>
 <rect x="36" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-12340ms"><rect x="36" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-12340ms"><rect x="36" y="117" width="11" height="11"/></g>
 <rect x="36" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-12220ms"><rect x="36" y="136" width="11" height="11"/></g>
 <rect x="36" y="155" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-5980ms"><rect x="36" y="155" width="11" height="11"/></g>
 <rect x="36" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-5860ms"><rect x="36" y="174" width="11" height="11"/></g>
 <rect x="51" y="60" width="11" height="11" fill="#111827"/>
 <rect x="51" y="79" width="11" height="11" fill="#111827"/>
 <rect x="51" y="98" width="11" height="11" fill="#111827"/>
@@ -73,14 +73,15 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="66" y="60" width="11" height="11" fill="#111827"/>
 <rect x="66" y="79" width="11" height="11" fill="#111827"/>
 <rect x="66" y="98" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-18460ms"><rect x="66" y="98" width="11" height="11"/></g>
 <rect x="66" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-12460ms"><rect x="66" y="117" width="11" height="11"/></g>
 <rect x="66" y="136" width="11" height="11" fill="#111827"/>
 <rect x="66" y="155" width="11" height="11" fill="#111827"/>
 <rect x="66" y="174" width="11" height="11" fill="#111827"/>
 <rect x="81" y="60" width="11" height="11" fill="#111827"/>
 <rect x="81" y="79" width="11" height="11" fill="#111827"/>
 <rect x="81" y="98" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-18400ms"><rect x="81" y="98" width="11" height="11"/></g>
 <rect x="81" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-12520ms"><rect x="81" y="117" width="11" height="11"/></g>
 <rect x="81" y="136" width="11" height="11" fill="#111827"/>
@@ -92,51 +93,51 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="96" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-24700ms"><rect x="96" y="60" width="11" height="11"/></g>
 <rect x="96" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-18940ms"><rect x="96" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-18940ms"><rect x="96" y="79" width="11" height="11"/></g>
 <rect x="96" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-18340ms"><rect x="96" y="98" width="11" height="11"/></g>
 <rect x="96" y="117" width="11" height="11" fill="#111827"/>
 <rect x="96" y="136" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-11980ms"><rect x="96" y="136" width="11" height="11"/></g>
 <rect x="96" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-6220ms"><rect x="96" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-6220ms"><rect x="96" y="155" width="11" height="11"/></g>
 <rect x="96" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-5620ms"><rect x="96" y="174" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-5620ms"><rect x="96" y="174" width="11" height="11"/></g>
 <rect x="111" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-24640ms"><rect x="111" y="60" width="11" height="11"/></g>
 <rect x="111" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-19000ms"><rect x="111" y="79" width="11" height="11"/></g>
 <rect x="111" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-18280ms"><rect x="111" y="98" width="11" height="11"/></g>
 <rect x="111" y="117" width="11" height="11" fill="#111827"/>
 <rect x="111" y="136" width="11" height="11" fill="#111827"/>
 <rect x="111" y="155" width="11" height="11" fill="#111827"/>
 <rect x="111" y="174" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-5560ms"><rect x="111" y="174" width="11" height="11"/></g>
 <rect x="126" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-24580ms"><rect x="126" y="60" width="11" height="11"/></g>
 <rect x="126" y="79" width="11" height="11" fill="#111827"/>
 <rect x="126" y="98" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-18220ms"><rect x="126" y="98" width="11" height="11"/></g>
 <rect x="126" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-12700ms"><rect x="126" y="117" width="11" height="11"/></g>
 <rect x="126" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-11860ms"><rect x="126" y="136" width="11" height="11"/></g>
 <rect x="126" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-6340ms"><rect x="126" y="155" width="11" height="11"/></g>
 <rect x="126" y="174" width="11" height="11" fill="#111827"/>
 <rect x="141" y="60" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-24520ms"><rect x="141" y="60" width="11" height="11"/></g>
 <rect x="141" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-19120ms"><rect x="141" y="79" width="11" height="11"/></g>
 <rect x="141" y="98" width="11" height="11" fill="#111827"/>
 <rect x="141" y="117" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-12760ms"><rect x="141" y="117" width="11" height="11"/></g>
 <rect x="141" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-11800ms"><rect x="141" y="136" width="11" height="11"/></g>
 <rect x="141" y="155" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-6400ms"><rect x="141" y="155" width="11" height="11"/></g>
 <rect x="141" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-5440ms"><rect x="141" y="174" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-5440ms"><rect x="141" y="174" width="11" height="11"/></g>
 <rect x="156" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-24460ms"><rect x="156" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-24460ms"><rect x="156" y="60" width="11" height="11"/></g>
 <rect x="156" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-19180ms"><rect x="156" y="79" width="11" height="11"/></g>
 <rect x="156" y="98" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-18100ms"><rect x="156" y="98" width="11" height="11"/></g>
 <rect x="156" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-12820ms"><rect x="156" y="117" width="11" height="11"/></g>
 <rect x="156" y="136" width="11" height="11" fill="#111827"/>
@@ -146,28 +147,28 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="156" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-5380ms"><rect x="156" y="174" width="11" height="11"/></g>
 <rect x="171" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-24400ms"><rect x="171" y="60" width="11" height="11"/></g>
 <rect x="171" y="79" width="11" height="11" fill="#111827"/>
 <rect x="171" y="98" width="11" height="11" fill="#111827"/>
 <rect x="171" y="117" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-12880ms"><rect x="171" y="117" width="11" height="11"/></g>
 <rect x="171" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-11680ms"><rect x="171" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-11680ms"><rect x="171" y="136" width="11" height="11"/></g>
 <rect x="171" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-6520ms"><rect x="171" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-6520ms"><rect x="171" y="155" width="11" height="11"/></g>
 <rect x="171" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-5320ms"><rect x="171" y="174" width="11" height="11"/></g>
 <rect x="186" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-24340ms"><rect x="186" y="60" width="11" height="11"/></g>
 <rect x="186" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-19300ms"><rect x="186" y="79" width="11" height="11"/></g>
 <rect x="186" y="98" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-17980ms"><rect x="186" y="98" width="11" height="11"/></g>
 <rect x="186" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-12940ms"><rect x="186" y="117" width="11" height="11"/></g>
-<rect x="186" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#F5C451" style="animation-delay:-11620ms"><g transform="translate(191.5 141.5)">
+<g class="pellet" fill="#F5C451" style="animation-delay:-12940ms"><g transform="translate(191.5 122.5)">
 <circle class="beacon" r="8" fill="url(#boost)" stroke="#F5C451" stroke-width=".8"/>
 <path d="M0 -6 6 0 0 6 -6 0Z" fill="#F5C451" stroke="#fff1b5"/>
 <path d="M0 -3 3 0 0 3 -3 0Z" fill="#563809"/></g></g>
+<rect x="186" y="136" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-11620ms"><rect x="186" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="186" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-6580ms"><rect x="186" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="186" y="174" width="11" height="11" fill="#111827"/>
@@ -177,30 +178,30 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="201" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-19360ms"><rect x="201" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="201" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-17920ms"><rect x="201" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-17920ms"><rect x="201" y="98" width="11" height="11"/></g>
 <rect x="201" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-13000ms"><rect x="201" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-13000ms"><rect x="201" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="201" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-11560ms"><rect x="201" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="201" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-6640ms"><rect x="201" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="201" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-5200ms"><rect x="201" y="174" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-5200ms"><rect x="201" y="174" width="11" height="11"/></g>
 <rect x="216" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-24220ms"><rect x="216" y="60" width="11" height="11"/></g>
 <rect x="216" y="79" width="11" height="11" fill="#111827"/>
 <rect x="216" y="98" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-17860ms"><rect x="216" y="98" width="11" height="11"/></g>
 <rect x="216" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-13060ms"><rect x="216" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-13060ms"><rect x="216" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="216" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-11500ms"><rect x="216" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="216" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-6700ms"><rect x="216" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-6700ms"><rect x="216" y="155" width="11" height="11"/></g>
 <rect x="216" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-5140ms"><rect x="216" y="174" width="11" height="11"/></g>
 <rect x="231" y="60" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-24160ms"><rect x="231" y="60" width="11" height="11"/></g>
 <rect x="231" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-19480ms"><rect x="231" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-19480ms"><rect x="231" y="79" width="11" height="11"/></g>
 <rect x="231" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-17800ms"><rect x="231" y="98" width="11" height="11"/></g>
 <rect x="231" y="117" width="11" height="11" fill="#111827"/>
@@ -208,13 +209,13 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="231" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-11440ms"><rect x="231" y="136" width="11" height="11"/></g>
 <rect x="231" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-6760ms"><rect x="231" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-6760ms"><rect x="231" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="231" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-5080ms"><rect x="231" y="174" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="246" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-24100ms"><rect x="246" y="60" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-24100ms"><rect x="246" y="60" width="11" height="11"/></g>
 <rect x="246" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-19540ms"><rect x="246" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-19540ms"><rect x="246" y="79" width="11" height="11"/></g>
 <rect x="246" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-17740ms"><rect x="246" y="98" width="11" height="11"/></g>
 <rect x="246" y="117" width="11" height="11" fill="#111827"/>
@@ -222,26 +223,26 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="246" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-11380ms"><rect x="246" y="136" width="11" height="11"/></g>
 <rect x="246" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-6820ms"><rect x="246" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-6820ms"><rect x="246" y="155" width="11" height="11"/></g>
 <rect x="246" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-5020ms"><rect x="246" y="174" width="11" height="11"/></g>
 <rect x="261" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-24040ms"><rect x="261" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-24040ms"><rect x="261" y="60" width="11" height="11"/></g>
 <rect x="261" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-19600ms"><rect x="261" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-19600ms"><rect x="261" y="79" width="11" height="11"/></g>
 <rect x="261" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-17680ms"><rect x="261" y="98" width="11" height="11"/></g>
 <rect x="261" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-13240ms"><rect x="261" y="117" width="11" height="11"/></g>
 <rect x="261" y="136" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-11320ms"><rect x="261" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="261" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-6880ms"><rect x="261" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-6880ms"><rect x="261" y="155" width="11" height="11"/></g>
 <rect x="261" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-4960ms"><rect x="261" y="174" width="11" height="11"/></g>
 <rect x="276" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-23980ms"><rect x="276" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-23980ms"><rect x="276" y="60" width="11" height="11"/></g>
 <rect x="276" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-19660ms"><rect x="276" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-19660ms"><rect x="276" y="79" width="11" height="11"/></g>
 <rect x="276" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-17620ms"><rect x="276" y="98" width="11" height="11"/></g>
 <rect x="276" y="117" width="11" height="11" fill="#111827"/>
@@ -269,11 +270,11 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="306" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-23860ms"><rect x="306" y="60" width="11" height="11"/></g>
 <rect x="306" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-19780ms"><rect x="306" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-19780ms"><rect x="306" y="79" width="11" height="11"/></g>
 <rect x="306" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-17500ms"><rect x="306" y="98" width="11" height="11"/></g>
 <rect x="306" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-13420ms"><rect x="306" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-13420ms"><rect x="306" y="117" width="11" height="11"/></g>
 <rect x="306" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-11140ms"><rect x="306" y="136" width="11" height="11"/></g>
 <rect x="306" y="155" width="11" height="11" fill="#111827"/>
@@ -283,29 +284,29 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="321" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-23800ms"><rect x="321" y="60" width="11" height="11"/></g>
 <rect x="321" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-19840ms"><rect x="321" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-19840ms"><rect x="321" y="79" width="11" height="11"/></g>
 <rect x="321" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-17440ms"><rect x="321" y="98" width="11" height="11"/></g>
 <rect x="321" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-13480ms"><rect x="321" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-13480ms"><rect x="321" y="117" width="11" height="11"/></g>
 <rect x="321" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-11080ms"><rect x="321" y="136" width="11" height="11"/></g>
 <rect x="321" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-7120ms"><rect x="321" y="155" width="11" height="11"/></g>
 <rect x="321" y="174" width="11" height="11" fill="#111827"/>
 <rect x="336" y="60" width="11" height="11" fill="#111827"/>
 <rect x="336" y="79" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-19900ms"><rect x="336" y="79" width="11" height="11"/></g>
 <rect x="336" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-17380ms"><rect x="336" y="98" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-17380ms"><rect x="336" y="98" width="11" height="11"/></g>
 <rect x="336" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-13540ms"><rect x="336" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-13540ms"><rect x="336" y="117" width="11" height="11"/></g>
 <rect x="336" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-11020ms"><rect x="336" y="136" width="11" height="11"/></g>
 <rect x="336" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-7180ms"><rect x="336" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-7180ms"><rect x="336" y="155" width="11" height="11"/></g>
 <rect x="336" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-4660ms"><rect x="336" y="174" width="11" height="11"/></g>
 <rect x="351" y="60" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-23680ms"><rect x="351" y="60" width="11" height="11"/></g>
 <rect x="351" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-19960ms"><rect x="351" y="79" width="11" height="11"/></g>
 <rect x="351" y="98" width="11" height="11" fill="#111827"/>
@@ -315,54 +316,54 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="351" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-10960ms"><rect x="351" y="136" width="11" height="11"/></g>
 <rect x="351" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-7240ms"><rect x="351" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-7240ms"><rect x="351" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="351" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-4600ms"><rect x="351" y="174" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-4600ms"><rect x="351" y="174" width="11" height="11"/></g>
 <rect x="366" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-23620ms"><rect x="366" y="60" width="11" height="11"/></g>
 <rect x="366" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-20020ms"><rect x="366" y="79" width="11" height="11"/></g>
 <rect x="366" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-17260ms"><rect x="366" y="98" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-17260ms"><rect x="366" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="366" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-13660ms"><rect x="366" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-13660ms"><rect x="366" y="117" width="11" height="11"/></g>
 <rect x="366" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-10900ms"><rect x="366" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-10900ms"><rect x="366" y="136" width="11" height="11"/></g>
 <rect x="366" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-7300ms"><rect x="366" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-7300ms"><rect x="366" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="366" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-4540ms"><rect x="366" y="174" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-4540ms"><rect x="366" y="174" width="11" height="11"/></g>
 <rect x="381" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-23560ms"><rect x="381" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-23560ms"><rect x="381" y="60" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="381" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-20080ms"><rect x="381" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-20080ms"><rect x="381" y="79" width="11" height="11"/></g>
 <rect x="381" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-17200ms"><rect x="381" y="98" width="11" height="11"/></g>
 <rect x="381" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-13720ms"><rect x="381" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-13720ms"><rect x="381" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="381" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-10840ms"><rect x="381" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-10840ms"><rect x="381" y="136" width="11" height="11"/></g>
 <rect x="381" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-7360ms"><rect x="381" y="155" width="11" height="11"/></g>
 <rect x="381" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-4480ms"><rect x="381" y="174" width="11" height="11"/></g>
 <rect x="396" y="60" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-23500ms"><rect x="396" y="60" width="11" height="11"/></g>
 <rect x="396" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-20140ms"><rect x="396" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-20140ms"><rect x="396" y="79" width="11" height="11"/></g>
 <rect x="396" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-17140ms"><rect x="396" y="98" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-17140ms"><rect x="396" y="98" width="11" height="11"/></g>
 <rect x="396" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-13780ms"><rect x="396" y="117" width="11" height="11"/></g>
 <rect x="396" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-10780ms"><rect x="396" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-10780ms"><rect x="396" y="136" width="11" height="11"/></g>
 <rect x="396" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-7420ms"><rect x="396" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-7420ms"><rect x="396" y="155" width="11" height="11"/></g>
 <rect x="396" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-4420ms"><rect x="396" y="174" width="11" height="11"/></g>
 <rect x="411" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-23440ms"><rect x="411" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-23440ms"><rect x="411" y="60" width="11" height="11"/></g>
 <rect x="411" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-20200ms"><rect x="411" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-20200ms"><rect x="411" y="79" width="11" height="11"/></g>
 <rect x="411" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-17080ms"><rect x="411" y="98" width="11" height="11"/></g>
 <rect x="411" y="117" width="11" height="11" fill="#111827"/>
@@ -374,7 +375,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="411" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-4360ms"><rect x="411" y="174" width="11" height="11"/></g>
 <rect x="426" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-23380ms"><rect x="426" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-23380ms"><rect x="426" y="60" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="426" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-20260ms"><rect x="426" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="426" y="98" width="11" height="11" fill="#111827"/>
@@ -392,90 +393,90 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="441" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-20320ms"><rect x="441" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="441" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-16960ms"><rect x="441" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-16960ms"><rect x="441" y="98" width="11" height="11"/></g>
 <rect x="441" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-13960ms"><rect x="441" y="117" width="11" height="11"/></g>
 <rect x="441" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-10600ms"><rect x="441" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-10600ms"><rect x="441" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="441" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-7600ms"><rect x="441" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-7600ms"><rect x="441" y="155" width="11" height="11"/></g>
 <rect x="441" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-4240ms"><rect x="441" y="174" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-4240ms"><rect x="441" y="174" width="11" height="11"/></g>
 <rect x="456" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-23260ms"><rect x="456" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-23260ms"><rect x="456" y="60" width="11" height="11"/></g>
 <rect x="456" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-20380ms"><rect x="456" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-20380ms"><rect x="456" y="79" width="11" height="11"/></g>
 <rect x="456" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-16900ms"><rect x="456" y="98" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-16900ms"><rect x="456" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="456" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-14020ms"><rect x="456" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-14020ms"><rect x="456" y="117" width="11" height="11"/></g>
 <rect x="456" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-10540ms"><rect x="456" y="136" width="11" height="11"/></g>
 <rect x="456" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-7660ms"><rect x="456" y="155" width="11" height="11"/></g>
 <rect x="456" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-4180ms"><rect x="456" y="174" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-4180ms"><rect x="456" y="174" width="11" height="11"/></g>
 <rect x="471" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-23200ms"><rect x="471" y="60" width="11" height="11"/></g>
 <rect x="471" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-20440ms"><rect x="471" y="79" width="11" height="11"/></g>
 <rect x="471" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-16840ms"><rect x="471" y="98" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-16840ms"><rect x="471" y="98" width="11" height="11"/></g>
 <rect x="471" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-14080ms"><rect x="471" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-14080ms"><rect x="471" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="471" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-10480ms"><rect x="471" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-10480ms"><rect x="471" y="136" width="11" height="11"/></g>
 <rect x="471" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-7720ms"><rect x="471" y="155" width="11" height="11"/></g>
 <rect x="471" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-4120ms"><rect x="471" y="174" width="11" height="11"/></g>
 <rect x="486" y="60" width="11" height="11" fill="#111827"/>
 <rect x="486" y="79" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-20500ms"><rect x="486" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="486" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-16780ms"><rect x="486" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="486" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-14140ms"><rect x="486" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="486" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-10420ms"><rect x="486" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-10420ms"><rect x="486" y="136" width="11" height="11"/></g>
 <rect x="486" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-7780ms"><rect x="486" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-7780ms"><rect x="486" y="155" width="11" height="11"/></g>
 <rect x="486" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-4060ms"><rect x="486" y="174" width="11" height="11"/></g>
 <rect x="501" y="60" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-23080ms"><rect x="501" y="60" width="11" height="11"/></g>
 <rect x="501" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-20560ms"><rect x="501" y="79" width="11" height="11"/></g>
 <rect x="501" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-16720ms"><rect x="501" y="98" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-16720ms"><rect x="501" y="98" width="11" height="11"/></g>
 <rect x="501" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-14200ms"><rect x="501" y="117" width="11" height="11"/></g>
 <rect x="501" y="136" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-10360ms"><rect x="501" y="136" width="11" height="11"/></g>
 <rect x="501" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-7840ms"><rect x="501" y="155" width="11" height="11"/></g>
 <rect x="501" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-4000ms"><rect x="501" y="174" width="11" height="11"/></g>
 <rect x="516" y="60" width="11" height="11" fill="#111827"/>
 <rect x="516" y="79" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-20620ms"><rect x="516" y="79" width="11" height="11"/></g>
 <rect x="516" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-16660ms"><rect x="516" y="98" width="11" height="11"/></g>
 <rect x="516" y="117" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-14260ms"><rect x="516" y="117" width="11" height="11"/></g>
 <rect x="516" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-10300ms"><rect x="516" y="136" width="11" height="11"/></g>
 <rect x="516" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-7900ms"><rect x="516" y="155" width="11" height="11"/></g>
 <rect x="516" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-3940ms"><rect x="516" y="174" width="11" height="11"/></g>
 <rect x="531" y="60" width="11" height="11" fill="#111827"/>
 <rect x="531" y="79" width="11" height="11" fill="#111827"/>
 <rect x="531" y="98" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-16600ms"><rect x="531" y="98" width="11" height="11"/></g>
 <rect x="531" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-14320ms"><rect x="531" y="117" width="11" height="11"/></g>
 <rect x="531" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-10240ms"><rect x="531" y="136" width="11" height="11"/></g>
 <rect x="531" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-7960ms"><rect x="531" y="155" width="11" height="11"/></g>
 <rect x="531" y="174" width="11" height="11" fill="#111827"/>
 <rect x="546" y="60" width="11" height="11" fill="#111827"/>
 <rect x="546" y="79" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-20740ms"><rect x="546" y="79" width="11" height="11"/></g>
 <rect x="546" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-16540ms"><rect x="546" y="98" width="11" height="11"/></g>
 <rect x="546" y="117" width="11" height="11" fill="#111827"/>
@@ -485,82 +486,82 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="546" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-8020ms"><rect x="546" y="155" width="11" height="11"/></g>
 <rect x="546" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-3820ms"><rect x="546" y="174" width="11" height="11"/></g>
 <rect x="561" y="60" width="11" height="11" fill="#111827"/>
 <rect x="561" y="79" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-20800ms"><rect x="561" y="79" width="11" height="11"/></g>
 <rect x="561" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-16480ms"><rect x="561" y="98" width="11" height="11"/></g>
 <rect x="561" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-14440ms"><rect x="561" y="117" width="11" height="11"/></g>
 <rect x="561" y="136" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-10120ms"><rect x="561" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="561" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-8080ms"><rect x="561" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-8080ms"><rect x="561" y="155" width="11" height="11"/></g>
 <rect x="561" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-3760ms"><rect x="561" y="174" width="11" height="11"/></g>
 <rect x="576" y="60" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-22780ms"><rect x="576" y="60" width="11" height="11"/></g>
 <rect x="576" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-20860ms"><rect x="576" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-20860ms"><rect x="576" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="576" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-16420ms"><rect x="576" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-16420ms"><rect x="576" y="98" width="11" height="11"/></g>
 <rect x="576" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-14500ms"><rect x="576" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-14500ms"><rect x="576" y="117" width="11" height="11"/></g>
 <rect x="576" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-10060ms"><rect x="576" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-10060ms"><rect x="576" y="136" width="11" height="11"/></g>
 <rect x="576" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-8140ms"><rect x="576" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-8140ms"><rect x="576" y="155" width="11" height="11"/></g>
 <rect x="576" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-3700ms"><rect x="576" y="174" width="11" height="11"/></g>
 <rect x="591" y="60" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-22720ms"><rect x="591" y="60" width="11" height="11"/></g>
 <rect x="591" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-20920ms"><rect x="591" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-20920ms"><rect x="591" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="591" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-16360ms"><rect x="591" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-16360ms"><rect x="591" y="98" width="11" height="11"/></g>
 <rect x="591" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-14560ms"><rect x="591" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-14560ms"><rect x="591" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="591" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-10000ms"><rect x="591" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-10000ms"><rect x="591" y="136" width="11" height="11"/></g>
 <rect x="591" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-8200ms"><rect x="591" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-8200ms"><rect x="591" y="155" width="11" height="11"/></g>
 <rect x="591" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-3640ms"><rect x="591" y="174" width="11" height="11"/></g>
 <rect x="606" y="60" width="11" height="11" fill="#111827"/>
 <rect x="606" y="79" width="11" height="11" fill="#111827"/>
 <rect x="606" y="98" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-16300ms"><rect x="606" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="606" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-14620ms"><rect x="606" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-14620ms"><rect x="606" y="117" width="11" height="11"/></g>
 <rect x="606" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-9940ms"><rect x="606" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-9940ms"><rect x="606" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="606" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-8260ms"><rect x="606" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-8260ms"><rect x="606" y="155" width="11" height="11"/></g>
 <rect x="606" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-3580ms"><rect x="606" y="174" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-3580ms"><rect x="606" y="174" width="11" height="11"/></g>
 <rect x="621" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-22600ms"><rect x="621" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-22600ms"><rect x="621" y="60" width="11" height="11"/></g>
 <rect x="621" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-21040ms"><rect x="621" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-21040ms"><rect x="621" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="621" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-16240ms"><rect x="621" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-16240ms"><rect x="621" y="98" width="11" height="11"/></g>
 <rect x="621" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-14680ms"><rect x="621" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-14680ms"><rect x="621" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="621" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-9880ms"><rect x="621" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="621" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-8320ms"><rect x="621" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-8320ms"><rect x="621" y="155" width="11" height="11"/></g>
 <rect x="621" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-3520ms"><rect x="621" y="174" width="11" height="11"/></g>
 <rect x="636" y="60" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-22540ms"><rect x="636" y="60" width="11" height="11"/></g>
 <rect x="636" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-21100ms"><rect x="636" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-21100ms"><rect x="636" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="636" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-16180ms"><rect x="636" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-16180ms"><rect x="636" y="98" width="11" height="11"/></g>
 <rect x="636" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-14740ms"><rect x="636" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-14740ms"><rect x="636" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="636" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-9820ms"><rect x="636" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="636" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-8380ms"><rect x="636" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-8380ms"><rect x="636" y="155" width="11" height="11"/></g>
 <rect x="636" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-3460ms"><rect x="636" y="174" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-3460ms"><rect x="636" y="174" width="11" height="11"/></g>
 <rect x="651" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-22480ms"><rect x="651" y="60" width="11" height="11"/></g>
 <rect x="651" y="79" width="11" height="11" fill="#111827"/>
@@ -568,31 +569,31 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="651" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-16120ms"><rect x="651" y="98" width="11" height="11"/></g>
 <rect x="651" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-14800ms"><rect x="651" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-14800ms"><rect x="651" y="117" width="11" height="11"/></g>
 <rect x="651" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-9760ms"><rect x="651" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-9760ms"><rect x="651" y="136" width="11" height="11"/></g>
 <rect x="651" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-8440ms"><rect x="651" y="155" width="11" height="11"/></g>
 <rect x="651" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-3400ms"><rect x="651" y="174" width="11" height="11"/></g>
 <rect x="666" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-22420ms"><rect x="666" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-22420ms"><rect x="666" y="60" width="11" height="11"/></g>
 <rect x="666" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-21220ms"><rect x="666" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-21220ms"><rect x="666" y="79" width="11" height="11"/></g>
 <rect x="666" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-16060ms"><rect x="666" y="98" width="11" height="11"/></g>
 <rect x="666" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-14860ms"><rect x="666" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-14860ms"><rect x="666" y="117" width="11" height="11"/></g>
 <rect x="666" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-9700ms"><rect x="666" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-9700ms"><rect x="666" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="666" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-8500ms"><rect x="666" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="666" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-3340ms"><rect x="666" y="174" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-3340ms"><rect x="666" y="174" width="11" height="11"/></g>
 <rect x="681" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-22360ms"><rect x="681" y="60" width="11" height="11"/></g>
 <rect x="681" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-21280ms"><rect x="681" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-21280ms"><rect x="681" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="681" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-16000ms"><rect x="681" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="681" y="117" width="11" height="11" fill="#111827"/>
@@ -600,9 +601,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="681" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-9640ms"><rect x="681" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="681" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-8560ms"><rect x="681" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-8560ms"><rect x="681" y="155" width="11" height="11"/></g>
 <rect x="681" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-3280ms"><rect x="681" y="174" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-3280ms"><rect x="681" y="174" width="11" height="11"/></g>
 <rect x="696" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-22300ms"><rect x="696" y="60" width="11" height="11"/></g>
 <rect x="696" y="79" width="11" height="11" fill="#111827"/>
@@ -610,14 +611,14 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="696" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-15940ms"><rect x="696" y="98" width="11" height="11"/></g>
 <rect x="696" y="117" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-14980ms"><rect x="696" y="117" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-14980ms"><rect x="696" y="117" width="11" height="11"/></g>
 <rect x="696" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-9580ms"><rect x="696" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-9580ms"><rect x="696" y="136" width="11" height="11"/></g>
 <rect x="696" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-8620ms"><rect x="696" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-8620ms"><rect x="696" y="155" width="11" height="11"/></g>
 <rect x="696" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-3220ms"><rect x="696" y="174" width="11" height="11"/></g>
 <rect x="711" y="60" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-22240ms"><rect x="711" y="60" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="711" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-21400ms"><rect x="711" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="711" y="98" width="11" height="11" fill="#111827"/>
@@ -629,52 +630,52 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="711" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-8680ms"><rect x="711" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="711" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-3160ms"><rect x="711" y="174" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-3160ms"><rect x="711" y="174" width="11" height="11"/></g>
 <rect x="726" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-22180ms"><rect x="726" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-22180ms"><rect x="726" y="60" width="11" height="11"/></g>
 <rect x="726" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-21460ms"><rect x="726" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-21460ms"><rect x="726" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="726" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-15820ms"><rect x="726" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="726" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-15100ms"><rect x="726" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="726" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-9460ms"><rect x="726" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-9460ms"><rect x="726" y="136" width="11" height="11"/></g>
 <rect x="726" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-8740ms"><rect x="726" y="155" width="11" height="11"/></g>
 <rect x="726" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-3100ms"><rect x="726" y="174" width="11" height="11"/></g>
 <rect x="741" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-22120ms"><rect x="741" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-22120ms"><rect x="741" y="60" width="11" height="11"/></g>
 <rect x="741" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-21520ms"><rect x="741" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-21520ms"><rect x="741" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="741" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-15760ms"><rect x="741" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-15760ms"><rect x="741" y="98" width="11" height="11"/></g>
 <rect x="741" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-15160ms"><rect x="741" y="117" width="11" height="11"/></g>
 <rect x="741" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-9400ms"><rect x="741" y="136" width="11" height="11"/></g>
 <rect x="741" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-8800ms"><rect x="741" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-8800ms"><rect x="741" y="155" width="11" height="11"/></g>
 <rect x="741" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-3040ms"><rect x="741" y="174" width="11" height="11"/></g>
 <rect x="756" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-22060ms"><rect x="756" y="60" width="11" height="11"/></g>
 <rect x="756" y="79" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-21580ms"><rect x="756" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="756" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-15700ms"><rect x="756" y="98" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="756" y="117" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-15220ms"><rect x="756" y="117" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="756" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-9340ms"><rect x="756" y="136" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-9340ms"><rect x="756" y="136" width="11" height="11"/></g>
 <rect x="756" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-8860ms"><rect x="756" y="155" width="11" height="11"/></g>
 <rect x="756" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-2980ms"><rect x="756" y="174" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-2980ms"><rect x="756" y="174" width="11" height="11"/></g>
 <rect x="771" y="60" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-22000ms"><rect x="771" y="60" width="11" height="11"/></g>
 <rect x="771" y="79" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-21640ms"><rect x="771" y="79" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-21640ms"><rect x="771" y="79" width="11" height="11"/></g>
 <rect x="771" y="98" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-15640ms"><rect x="771" y="98" width="11" height="11"/></g>
 <rect x="771" y="117" width="11" height="11" fill="#111827"/>
@@ -682,24 +683,24 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="771" y="136" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-9280ms"><rect x="771" y="136" width="11" height="11"/></g>
 <rect x="771" y="155" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-8920ms"><rect x="771" y="155" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-8920ms"><rect x="771" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="771" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#1CFF7A" style="animation-delay:-2920ms"><rect x="771" y="174" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-2920ms"><rect x="771" y="174" width="11" height="11"/></g>
 <rect x="786" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-21940ms"><rect x="786" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-21940ms"><rect x="786" y="60" width="11" height="11"/></g>
 <rect x="786" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#0f3d44" style="animation-delay:-21700ms"><rect x="786" y="79" width="11" height="11"/></g>
 <rect x="786" y="98" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-15580ms"><rect x="786" y="98" width="11" height="11"/></g>
 <rect x="786" y="117" width="11" height="11" fill="#111827"/>
+<g class="pellet" fill="#0f3d44" style="animation-delay:-15340ms"><rect x="786" y="117" width="11" height="11"/></g>
 <rect x="786" y="136" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-9220ms"><rect x="786" y="136" width="11" height="11"/></g>
+<g class="pellet" fill="#14b8a6" style="animation-delay:-9220ms"><rect x="786" y="136" width="11" height="11"/></g>
 <rect x="786" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-8980ms"><rect x="786" y="155" width="11" height="11"/></g>
 <rect x="786" y="174" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#14b8a6" style="animation-delay:-2860ms"><rect x="786" y="174" width="11" height="11"/></g>
 <rect x="801" y="60" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#14b8a6" style="animation-delay:-21880ms"><rect x="801" y="60" width="11" height="11"/></g>
+<g class="pellet" fill="#1CFF7A" style="animation-delay:-21880ms"><rect x="801" y="60" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="801" y="79" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-21760ms"><rect x="801" y="79" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="801" y="98" width="11" height="11" fill="#111827"/>
@@ -711,7 +712,6 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="801" y="155" width="11" height="11" fill="#111827"/>
 <g class="pellet" fill="#1CFF7A" style="animation-delay:-9040ms"><rect x="801" y="155" width="11" height="11" stroke="#1CFF7A" stroke-width="3" stroke-opacity=".18"/></g>
 <rect x="801" y="174" width="11" height="11" fill="#111827"/>
-<g class="pellet" fill="#0f3d44" style="animation-delay:-2800ms"><rect x="801" y="174" width="11" height="11"/></g>
 <g clip-path="url(#lane)"><g class="runner" style="--lag:-25140ms" transform="translate(641.5 65.5)">
 <g class="facing">
 <rect x="-12" y="-8" width="24" height="16" fill="#070a10" opacity=".85"/>
