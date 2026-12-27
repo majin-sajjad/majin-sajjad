@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T21:47:24.345Z",
+  "generatedAt": "2026-12-27T05:41:16.503Z",
   "login": "majin-sajjad",
   "year": 2026,
   "totals": {
-    "year": 19462,
-    "rolling12m": 19503,
+    "year": 19539,
+    "rolling12m": 19580,
     "activeDays": 291,
-    "daysLeftInYear": 6,
+    "daysLeftInYear": 5,
     "avgPerActiveDay": 67,
-    "last7Days": 1572,
-    "last30Days": 3010,
+    "last7Days": 1524,
+    "last30Days": 3075,
     "longestStreak": 41,
     "currentStreak": 11,
     "peakDay": {
@@ -64,48 +64,11 @@
     },
     {
       "month": "Dec",
-      "total": 2852
+      "total": 2929
     }
   ],
   "calendar": {
     "weeks": [
-      [
-        {
-          "date": "2025-12-21",
-          "count": 3,
-          "level": "FIRST_QUARTILE"
-        },
-        {
-          "date": "2025-12-22",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-23",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-24",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-25",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-26",
-          "count": 0,
-          "level": "NONE"
-        },
-        {
-          "date": "2025-12-27",
-          "count": 0,
-          "level": "NONE"
-        }
-      ],
       [
         {
           "date": "2025-12-28",
@@ -2021,13 +1984,20 @@
         },
         {
           "date": "2026-12-25",
-          "count": 267,
+          "count": 308,
           "level": "THIRD_QUARTILE"
         },
         {
           "date": "2026-12-26",
-          "count": 2,
+          "count": 38,
           "level": "FIRST_QUARTILE"
+        }
+      ],
+      [
+        {
+          "date": "2026-12-27",
+          "count": 0,
+          "level": "NONE"
         }
       ]
     ]
