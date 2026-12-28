@@ -26,7 +26,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <rect x="33" y="14" width="4" height="9" fill="#39ff7f"/>
 <text x="48" y="28" font-size="14" font-weight="bold">SIGNAL <tspan fill="#39ff7f">//</tspan> 2026 VELOCITY</text>
 <path d="M268 11H410V29L404 35H268Z" fill="#39ff7f" fill-opacity=".08" stroke="#39ff7f" stroke-opacity=".6"/>
-<text x="339" y="27" text-anchor="middle" font-weight="bold" font-size="11" fill="#39ff7f">▲ PEAK: DEC 3,276</text>
+<text x="339" y="27" text-anchor="middle" font-weight="bold" font-size="11" fill="#39ff7f">▲ PEAK: DEC 3,277</text>
 <path d="M7 46.5H419V314L410 323H7Z" fill="#070a10" stroke="#1e293b"/>
 <path d="M16 86H410M16 135H410M16 184H410M16 233H410" stroke="#163022" stroke-dasharray="2 4"/>
 <path d="M16 286.5H410" stroke="#39ff7f" stroke-opacity=".75"/>
@@ -45,38 +45,38 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text y="305" font-size="11.5" fill="#86b99a">Feb</text>
 </g>
 <g transform="translate(96.5 0)" text-anchor="middle">
-<line x1="0" y1="106.85" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
-<path d="M0 278v-160.15" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
-<path d="M0 278v-160.15" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="100.85" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,981</text>
+<line x1="0" y1="106.9" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
+<path d="M0 278v-160.1" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
+<path d="M0 278v-160.1" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
+<text y="100.9" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,981</text>
 <text y="305" font-size="11.5" fill="#86b99a">Mar</text>
 </g>
 <g transform="translate(129.75 0)" text-anchor="middle">
-<line x1="0" y1="213.33" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
-<path d="M0 278v-53.67" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
-<path d="M0 278v-53.67" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="207.33" font-size="10.2" font-weight="bold" fill="#7ef2a6">999</text>
+<line x1="0" y1="213.35" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
+<path d="M0 278v-53.65" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
+<path d="M0 278v-53.65" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
+<text y="207.35" font-size="10.2" font-weight="bold" fill="#7ef2a6">999</text>
 <text y="305" font-size="11.5" fill="#86b99a">Apr</text>
 </g>
 <g transform="translate(163 0)" text-anchor="middle">
-<line x1="0" y1="222.84" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
-<path d="M0 278v-44.16" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
-<path d="M0 278v-44.16" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="216.84" font-size="10.2" font-weight="bold" fill="#7ef2a6">822</text>
+<line x1="0" y1="222.85" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
+<path d="M0 278v-44.15" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
+<path d="M0 278v-44.15" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
+<text y="216.85" font-size="10.2" font-weight="bold" fill="#7ef2a6">822</text>
 <text y="305" font-size="11.5" fill="#86b99a">May</text>
 </g>
 <g transform="translate(196.25 0)" text-anchor="middle">
-<line x1="0" y1="168.63" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
-<path d="M0 278v-98.37" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
-<path d="M0 278v-98.37" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="162.63" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">1,831</text>
+<line x1="0" y1="168.66" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
+<path d="M0 278v-98.34" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
+<path d="M0 278v-98.34" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
+<text y="162.66" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">1,831</text>
 <text y="305" font-size="11.5" fill="#86b99a">Jun</text>
 </g>
 <g transform="translate(229.5 0)" text-anchor="middle">
-<line x1="0" y1="146.34" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
-<path d="M0 278v-120.66" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
-<path d="M0 278v-120.66" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="140.34" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,246</text>
+<line x1="0" y1="146.37" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
+<path d="M0 278v-120.63" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
+<path d="M0 278v-120.63" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
+<text y="140.37" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,246</text>
 <text y="305" font-size="11.5" fill="#86b99a">Jul</text>
 </g>
 <g transform="translate(262.75 0)" text-anchor="middle">
@@ -87,31 +87,31 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Ar
 <text y="305" font-size="11.5" fill="#86b99a">Aug</text>
 </g>
 <g transform="translate(296 0)" text-anchor="middle">
-<line x1="0" y1="158.48" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
-<path d="M0 278v-108.52" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
-<path d="M0 278v-108.52" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="152.48" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,020</text>
+<line x1="0" y1="158.51" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
+<path d="M0 278v-108.49" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
+<path d="M0 278v-108.49" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
+<text y="152.51" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,020</text>
 <text y="305" font-size="11.5" fill="#86b99a">Sep</text>
 </g>
 <g transform="translate(329.25 0)" text-anchor="middle">
-<line x1="0" y1="109" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
-<path d="M0 278v-158" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
-<path d="M0 278v-158" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="103" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,941</text>
+<line x1="0" y1="109.05" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
+<path d="M0 278v-157.95" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
+<path d="M0 278v-157.95" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
+<text y="103.05" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,941</text>
 <text y="305" font-size="11.5" fill="#86b99a">Oct</text>
 </g>
 <g transform="translate(362.5 0)" text-anchor="middle">
-<line x1="0" y1="147.68" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
-<path d="M0 278v-119.32" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
-<path d="M0 278v-119.32" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="141.68" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,221</text>
+<line x1="0" y1="147.72" x2="0" y2="285" stroke="#39ff7f" stroke-width="1.6" opacity=".88"/>
+<path d="M0 278v-119.28" stroke="url(#bull)" stroke-width="20" opacity=".13"/>
+<path d="M0 278v-119.28" stroke="url(#bull)" stroke-width="13" stroke-dasharray="7 2"/>
+<text y="141.72" font-size="10.2" font-weight="bold" fill="#7ef2a6" textLength="29" lengthAdjust="spacingAndGlyphs">2,221</text>
 <text y="305" font-size="11.5" fill="#86b99a">Nov</text>
 </g>
 <g transform="translate(395.75 0)" text-anchor="middle">
 <line x1="0" y1="88" x2="0" y2="285" stroke="#a3ff7a" stroke-width="1.6" opacity=".88"/>
 <path d="M0 278v-176" stroke="url(#peak)" stroke-width="20" opacity=".13"/>
 <path d="M0 278v-176" stroke="url(#peak)" stroke-width="13" stroke-dasharray="7 2"/>
-<text y="82" font-size="10.2" font-weight="bold" fill="#a3ff7a" textLength="29" lengthAdjust="spacingAndGlyphs">3,276</text>
+<text y="82" font-size="10.2" font-weight="bold" fill="#a3ff7a" textLength="29" lengthAdjust="spacingAndGlyphs">3,277</text>
 <text y="305" font-size="11.5" fill="#39ff7f">Dec</text>
 </g>
 </g><g transform="translate(438.5 .5)">
