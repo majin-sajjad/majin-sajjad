@@ -6,7 +6,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/arcade-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/arcade-light.svg">
-  <img src="assets/arcade-light.svg" width="848" alt="Commit grid. Four signals sweep 52 weeks of contributions above the wireframe Orca. The parallel worktree engine runs concurrent panes in isolated sandboxes. In 2026, 296 active days, a 41-day best streak and a peak of 589 on Mar 11. 20,171 contributions over the last 12 months.">
+  <img src="assets/arcade-light.svg" width="848" alt="Commit grid. Four signals sweep 52 weeks of contributions above the wireframe Orca. The parallel worktree engine runs concurrent panes in isolated sandboxes. In 2026, 296 active days, a 41-day best streak and a peak of 589 on Mar 11. 20,174 contributions over the last 12 months.">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/arsenal-dark.svg">
